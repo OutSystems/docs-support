@@ -303,6 +303,14 @@
     # Vulnerabilities
     - href: security/vulnerabilities/intro.md
     - topics:
+        - href: security/vulnerabilities/vulnerability-RPM-7390.md
+        - href: security/vulnerabilities/vulnerability-RPM-7375.md
+        - href: security/vulnerabilities/vulnerability-RPM-7355.md
+        - href: security/vulnerabilities/vulnerability-RPM-7350.md
+        - href: security/vulnerabilities/vulnerability-RPM-7345.md
+        - href: security/vulnerabilities/vulnerability-RPM-7339.md
+        - href: security/vulnerabilities/vulnerability-RPM-7336.md
+        - href: security/vulnerabilities/vulnerability-RPM-7332.md
         - href: security/vulnerabilities/vulnerability-RPM-7373.md
         - href: security/vulnerabilities/vulnerability-RPM-7369.md
         - href: security/vulnerabilities/vulnerability-RPM-7364.md
