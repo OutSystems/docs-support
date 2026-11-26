@@ -30,7 +30,7 @@ isautopublish: true
 
 # How OutSystems helps you address OWASP top 10
 
-The [OWASP Top 10](https://owasp.org/www-project-top-ten/), [OWASP Low Code Top 10](https://owasp.org/www-project-top-10-low-code-no-code-security-risks/), and [OWASP Mobile Top 10](https://owasp.org/www-project-mobile-top-10/) represent a broad consensus about the most critical security risks to web and mobile applications.
+The [OWASP Top 10](https://owasp.org/www-project-top-ten/), [OWASP Low Code Top 10](https://owasp.org/projects/low-codeno-code-top-10), and [OWASP Mobile Top 10](https://owasp.org/www-project-mobile-top-10/) represent a broad consensus about the most critical security risks to web and mobile applications.
 
 When you assess how a platform handles application security, use the OWASP Top 10 as a baseline for awareness. The OWASP Top 10 isn't a security standard or a certification, and it doesn't cover every security risk. To verify security requirements in detail, OWASP publishes the [Application Security Verification Standard (ASVS)](https://owasp.org/www-project-application-security-verification-standard/).
 
