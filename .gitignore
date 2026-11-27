@@ -18,4 +18,7 @@ styles/*
 **/mcp.json
 
 # Ignore MacOS specific folder customization files
-.DS_Store
+.DS_Store# Python bytecode and caches (the CI scripts under .github/scripts are Python)
+__pycache__/
+*.py[cod]
+.pytest_cache/
