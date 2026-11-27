@@ -8,8 +8,15 @@ pageprivacy: public
 
 
 <style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_outsystems_developer_cloud_2026-11-25" > New</h3>
+<ul>
+<li>Mentor now tells you right away when you don't have the Mentor Use permission on the app you select, instead of offering changes it can't make. (RDCAG-443)</li>
+</ul>
 <h3 id="bug_fixing_outsystems_developer_cloud_2026-11-25" >Bug Fixing</h3>
 <ul>
-<li>Fixed an issue that caused the context_search tool to return an empty result, instead of a validation message, when called with an unknown objects value. Now, the call is refused and the message lists the accepted object types. (RDEV-10825)</li>
+<li>OutSystems MCP: Fixed an issue that caused context_graph calls to be rejected with a “Server is busy” error when several of them ran at the same time for the same tenant. (RDEV-10565)</li>
+<li>OutSystems MCP: Fixed an issue that caused context_search to return an empty result, instead of an error listing the accepted values, when called with an unknown objects value. (RDEV-10825)</li>
+<li>Fixed an issue that prevented Mentor from opening apps that reference mobile plugins. (RDMOR-5013)</li>
+<li>OutSystems MCP: The mentor_prompt tool description now says that Mentor doesn't support mobile apps and mobile libraries, so AI assistants don't ask Mentor to work on them. (RDMOR-5028)</li>
 </ul>
 
