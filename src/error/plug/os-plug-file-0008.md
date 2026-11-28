@@ -15,7 +15,6 @@ platform-version: odc,o11
 figma:
 audience:
   - Developer
-  - Front-end developer
 outsystems-tools:
   - service studio
   - odc studio
