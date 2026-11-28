@@ -6,6 +6,7 @@ tags:
   - Cordova
   - iOS
   - Mobile app
+  - Native App
   - Plugins
   - Troubleshooting
 locale: en-us

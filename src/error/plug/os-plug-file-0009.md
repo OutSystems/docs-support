@@ -3,6 +3,7 @@ summary: OS-PLUG-FILE-0009 error on Android when a file plugin operation uses an
 tags:
   - Android
   - Cordova
+  - File Storage
   - Mobile app
   - Plugins
   - Troubleshooting

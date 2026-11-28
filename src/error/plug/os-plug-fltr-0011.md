@@ -2,8 +2,9 @@
 summary: OS-PLUG-FLTR-0011 is a catch-all OutSystems platform File Transfer plugin error caused by I/O failures, missing directories, or stream errors.
 tags:
   - Android
-  - Cordova
+  - Debugging
   - iOS
+  - Logging
   - Mobile app
   - Plugins
   - Troubleshooting
