@@ -4,7 +4,7 @@ coverage-type:
   - remember
 tags:
   - Android
-  - Forge
+  - Cordova
   - iOS
   - Lifecycle
   - Mobile app
