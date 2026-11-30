@@ -21,6 +21,7 @@ pageprivacy: public
 <li>Fixed an issue where the listApps tool of the Service Studio MCP Server returned a different key for the same module every time it was opened. (R11DT-4279)</li>
 <li>Fixed an issue where Convert to Reactive crashed when converting Processes that contain SendEmail nodes. Each SendEmail node is now replaced with an empty Automatic Activity node, along with a reminder to edit it manually later. (R11DT-4486)</li>
 <li>Fixed an issue that cut off the last character of the selected source name in the Join source dropdowns of Aggregates. (RDPIM-4492)</li>
+<li>Fixed an issue that kept the "Last modified by" information of a Script, Screen, Block or Theme from updating after its JavaScript or CSS was edited, including when merging changes to a Script. (RDPIM-4495)</li>
 <li>Fixed an issue that prevented opening a module when the username or password started with a hyphen. (RPM-2835) <span class="cattag">Service Studio</span>  <span class="cattag">Command line</span> </li>
 <li>Restricted the usage data collected by the O11 MCP Server to basic tool usage and performance metrics. (RPM-7415) <span class="cattag">Service Studio</span> </li>
 <li>Fixed an issue where Reactive modules edited through the Service Studio MCP could lose the Feedback Message icons after publishing. (RPM-7484) <span class="cattag">Service Studio</span>  <span class="cattag">AI-Assisted Development</span> </li>
