@@ -928,7 +928,6 @@
     - href: forge/components/forge-components-best-practices.md
     - href: forge/forge-faqs/forge-faqs.md
     - topics:
-        - href: forge/forge-faqs/forge-overview.md
         - href: forge/forge-faqs/share-project.md
         - href: forge/forge-faqs/review-project.md
         - href: forge/forge-faqs/curate-project.md
