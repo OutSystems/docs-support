@@ -3,6 +3,7 @@ summary: OS-PLUG-KSTR-0007 error on iOS occurs when the Keychain key is not foun
 tags:
   - iOS
   - Mobile app
+  - Native App
   - Plugins
   - Troubleshooting
 locale: en-us
