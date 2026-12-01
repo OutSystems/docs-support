@@ -13,6 +13,7 @@ figma:
 coverage-type:
   - remember
   - understand
+  - apply
 topic:
   - configure-user-domains
   - end-user-counting
