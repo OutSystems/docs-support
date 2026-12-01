@@ -22,3 +22,4 @@ styles/*
 __pycache__/
 *.py[cod]
 .pytest_cache/
+# Python bytecode and caches (the CI scripts under .github/scripts are Python)
