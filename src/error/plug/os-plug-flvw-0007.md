@@ -1,5 +1,5 @@
 ---
-summary: URL to open is either null or empty.
+summary: File Viewer plugin URL errors in the OutSystems platform occur when an empty value prevents document opening on iOS or Android.
 tags:
   - Android
   - Cordova

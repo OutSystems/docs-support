@@ -1,5 +1,5 @@
 ---
-summary: The download failed.
+summary: iOS plugin download errors in the OutSystems platform, including invalid URLs, network issues, server errors, and timeouts.
 tags:
   - Cordova
   - iOS

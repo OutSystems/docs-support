@@ -1,5 +1,5 @@
 ---
-summary: Could not open the document.
+summary: File Viewer Plugin document open errors on iOS and Android require retrying, re-creating, or re-downloading the file.
 tags:
   - Android
   - Cordova

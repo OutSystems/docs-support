@@ -1,5 +1,5 @@
 ---
-summary: Path of the file to open is either null or empty.
+summary: OutSystems platform File Viewer plugin errors on empty paths; validate file paths before opening documents on iOS and Android.
 tags:
   - Android
   - Cordova

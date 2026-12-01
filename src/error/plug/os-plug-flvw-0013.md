@@ -1,5 +1,5 @@
 ---
-summary: The file has no extension.
+summary: iOS file extension errors in OutSystems platform apps prevent documents from opening when filenames lack valid extensions.
 tags:
   - Cordova
   - iOS

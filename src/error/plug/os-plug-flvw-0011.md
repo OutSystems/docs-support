@@ -1,5 +1,5 @@
 ---
-summary: Cordova bridge isn't initialized.
+summary: OutSystems File Viewer iOS Cordova bridge errors require app initialization before client actions run.
 tags:
   - Cordova
   - iOS

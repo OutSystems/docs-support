@@ -1,5 +1,5 @@
 ---
-summary: Invalid parameters.
+summary: File Viewer plugin errors in the OutSystems platform, including invalid Android paths and resource paths missing the `resources/` prefix.
 tags:
   - Android
   - Cordova

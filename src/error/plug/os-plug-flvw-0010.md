@@ -1,5 +1,5 @@
 ---
-summary: There is no app to open this document.
+summary: Android document viewer errors in OutSystems occur when no compatible app handles a file type; install a viewer and verify the extension.
 tags:
   - Android
   - Cordova
