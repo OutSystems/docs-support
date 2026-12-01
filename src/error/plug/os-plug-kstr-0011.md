@@ -19,7 +19,6 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - using-cordova-plugins
   - keystore-unhandled-error
 isautopublish: true
 ---

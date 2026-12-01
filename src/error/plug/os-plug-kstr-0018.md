@@ -22,7 +22,6 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - using-cordova-plugins
   - keystore-browser-fallback
 isautopublish: true
 ---
