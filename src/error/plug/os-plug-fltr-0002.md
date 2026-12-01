@@ -2,9 +2,10 @@
 summary: OS-PLUG-FLTR-0002 error in OutSystems mobile apps occurs when the File Transfer Plugin was updated but the mobile package wasn't regenerated.
 tags:
   - Android
-  - Cordova
+  - Deploy
   - iOS
   - Mobile app
+  - Native App
   - Plugins
   - Troubleshooting
 locale: en-us

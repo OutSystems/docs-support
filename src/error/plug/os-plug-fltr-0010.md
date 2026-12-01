@@ -1,7 +1,9 @@
 ---
 summary: "OS-PLUG-FLTR-0010 HTTP error in the OutSystems platform File Transfer plugin: causes, impact, and fixes for 401, 403, 404, and 5xx status codes."
 tags:
+  - Android
   - Cordova
+  - iOS
   - Mobile app
   - Plugins
   - Troubleshooting
