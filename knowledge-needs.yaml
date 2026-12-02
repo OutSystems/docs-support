@@ -20366,13 +20366,33 @@ knowledge-needs:
         confirm it's valid, re-exporting it as a PNG in the required dimensions,
         and updating the app's splash screen configuration, so that the mobile
         app package generates successfully.
+    - name: Adaptive icon image size error
+      id: adaptive-icon-image-size-error
+      description: 'Wants to resolve the OS-MABS-PRJ-40005 "Image for adaptive
+        icon <Layer> must be square and at least 432x432 pixels, but is
+        <Actual>." error, caused by an Android adaptive icon layer image that
+        isn''t square or is a raster image smaller than 432 x 432 px, by
+        replacing it with a square SVG image or a square raster image of at
+        least 432 x 432 px, so that the mobile app package generates
+        successfully.'
+    - name: Layered icon file error
+      id: layered-icon-file-error
+      description: 'Wants to resolve the OS-MABS-PRJ-40006 "The iOS layered
+        icon couldn''t be used: <Reason>" error, caused by a compressed Icon
+        Composer file that is damaged, contains no .icon folder or more than
+        one, or contains an invalid .icon folder, by compressing a single
+        .icon folder saved by Icon Composer and importing it again, so that
+        the mobile app package generates successfully.'
     - name: Invalid project config error
       id: invalid-project-config-error
       description: 'Wants to resolve the OS-MABS-PRJ-50001 "The project
         configuration is invalid. If the problem persists, open a support
-        case." error, by regenerating the app package or contacting
-        OutSystems Support if the problem persists, so that the mobile app
-        package generates successfully.'
+        case." error, caused by a missing app icon or adaptive icon layer
+        image, or by an internal configuration file with invalid content, by
+        correcting the image references in the icons build configuration,
+        regenerating the app package, or contacting OutSystems Support if the
+        problem persists, so that the mobile app package generates
+        successfully.'
     - name: Splash image resize error
       id: splash-image-resize-error
       description: 'Wants to resolve the OS-MABS-PRJ-50002 "An error occurred
