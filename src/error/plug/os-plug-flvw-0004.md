@@ -21,8 +21,9 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - using-cordova-plugins
   - file-viewer-actions
+  - file-viewer-not-found
+  - using-cordova-plugins
 isautopublish: true
 ---
 
