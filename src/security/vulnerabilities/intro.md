@@ -114,7 +114,7 @@ The phases of tackling a vulnerability found for OutSystems products are based o
 * Remediate (plan and fix)
 * Release
 
-For **Low** and **Medium** severity vulnerabilities, once the fix is released, information about the vulnerability is published in the Release Notes  [Release Notes](https://success.outsystems.com/support/release_notes/) for the impacted products.
+For **Low** and **Medium** severity vulnerabilities, once the fix is released, information about the vulnerability is published in the [release notes](https://success.outsystems.com/support/release_notes/) for the impacted products.
 
 For **High** and **Critical** severity vulnerabilities the following steps are as follows:
 
