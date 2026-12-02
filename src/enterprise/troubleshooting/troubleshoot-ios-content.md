@@ -1,5 +1,6 @@
 ---
 tags:
+  - Authorization
   - iOS
   - Mobile app
   - Native App
@@ -22,6 +23,7 @@ coverage-type:
 topic:
   - configure-csp-mobile-app-iframes
   - fix-safari-cookie-block
+isautopublish: true
 ---
 
 # Troubleshooting OutSystems apps on iOS devices
@@ -43,7 +45,7 @@ https://YOUR_APP_URL
 
 ## Common problems with embedded iframes in iOS apps
 
-### iframe content is blocked
+### Iframe content is blocked
 
 If iframe content displays as expected on Android on a browser but not on iOS, the most probable cause is that the custom `outsystems://` scheme is missing.
 
@@ -54,9 +56,33 @@ outsystems://YOUR_APP_URL
 https://YOUR_APP_URL
 ```
 
-You can get more information if you notice this behavior from the **Service Center**  [monitoring page](#monitoring). You can identify the issue by searching the **Interrupting main resource load due to CSP frame-ancestors or X-Frame-Options** error log.
+If an iframe is blocked, check the error log in the **Service Center** monitoring section. For more information, refer to [Service Center logs](../../troubleshooting/logs/service-center-logs.md). To identify this issue, search for the **Interrupting main resource load due to CSP frame-ancestors or X-Frame-Options** error.
 
-### iframe content is displayed but does not behave as expected
+### Iframe content is blank in apps built with MABS 13 or later
+
+In apps built with MABS 13 or later, the main WebView only loads pages from the app's own host. On iOS, an iframe that points to another host stays blank, even when the **frame-ancestors** directive is configured correctly. On Android, the iframe loads. The app log shows the following message:
+
+```
+Internal navigation rejected - <allow-navigation> not set for url='https://YOUR_IFRAME_URL'
+```
+
+To allow the iframe to load, add its host to `network.allowNavigation` in the extensibility configurations of the app, for example:
+
+```json
+{
+  "appConfigurations": {
+    "network": {
+      "allowNavigation": ["https://app.example.net/*", "https://portal.example.com/*"]
+    }
+  }
+}
+```
+
+Generate and install a new build of the app for the change to take effect. For more information, refer to [Allow navigation to other hosts](https://success.outsystems.com/Documentation/11/Delivering_Mobile_Apps/Customize_Your_Mobile_App/Configure_Accessible_Domains_for_Your_Mobile_App#allow-navigation).
+
+The same restriction applies to navigation. A **RedirectToURL** destination or a link that points to another host opens in Safari instead of the app's WebView. To show external content inside the app, use the [InAppBrowser plugin](https://success.outsystems.com/Documentation/11/Extensibility_and_Integration/Mobile_Plugins/InAppBrowser_Plugin).
+
+### Iframe content is displayed but does not behave as expected
 
 With the [version 2.3](https://webkit.org/blog/9521/intelligent-tracking-prevention-2-3/) release of Apple’s Webkit Intelligent Tracking Prevention (ITP) in 2017, Safari on iOS 13 and iPadOS beta, and Safari 13 on macOS, blocks all cookies for cross-site resources by default.
 
@@ -77,7 +103,7 @@ You can read more about this issue in the [Safari Blocks Third-Party Cookies by 
 
 In March 2020, Apple published a blog post ([Full Third-Party Cookie Blocking](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/)) that suggested two workarounds to address developer concerns about legitimate third-party cookies, such as those used by **OutSystems** to store login and session information.
 
-#### OAuth 2.0 Authorization
+#### OAuth 2.0 authorization
 
 One method requires the end-user to authenticate third-party apps (such as `https://app.example.net` in an iframe) to forward an authorization token to a hosting website which can then establish a first-party login session.
 
@@ -142,7 +168,7 @@ Include the following elements on the portal page (`https://portal.example.com`)
  <script>
 ```
 
-##### iframe app
+##### Iframe app
 
 The hosted **OutSystems** app in the iframe element (`https://app.example.net`) should begin with a mechanism for the user to authorize the use of cookies.
 
