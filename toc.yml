@@ -29,6 +29,9 @@
     - topics:
         - href: release-articles/mabs/mabs-versioning-and-lifecycle.md
         - href: release-articles/mabs/mabs-beta-support.md
+        - href: release-articles/mabs/mabs-13.md
+        - topics:
+            - href: release-notes/mabs/13/13.0/13.0.md
         - href: release-articles/mabs/mabs-12.md
         - topics:
             - href: release-notes/mabs/12/12.1/12.1.md
