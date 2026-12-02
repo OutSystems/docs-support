@@ -23,7 +23,7 @@ isautopublish: true
 topic:
   - mabs-version-support
 ---
-# Mobile apps build service versions
+# Mobile Apps Build Service versions
 
 <div class="info" markdown="1">
 
@@ -35,10 +35,65 @@ Applies only to **Mobile apps**.
 
 These are the available MABS versions:
 
-<!--
 ## Beta
 
-See [Support provided for beta versions](mabs-beta-support.md) for details on the OutSystems policy regarding new mobile operating system support. -->
+See [Support provided for beta versions](mabs-beta-support.md) for details on the OutSystems policy regarding new mobile operating system support.
+
+<div class="info" markdown="1">
+
+### Version 13.0
+
+[See release notes](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/mabs_13_0/)<br/>
+
+Released as Beta on December 2nd, 2026 <br/>
+Released to GA to be announced <br/>
+Deprecation date to be announced <br/>
+Obsolete date to be announced <br/>
+
+</div>
+
+<div class="warning" markdown="1">
+
+It's recommended to update all supported plugins to the latest version available on the Forge. For more details, please check the [release notes](https://success.outsystems.com/support/release_notes/mobile_apps_build_service_versions/mabs_13_release_notes/mabs_13_0/).
+
+</div>
+
+This version can run your apps on:
+
+<small>![Icon representing the Android operating system.](images/android-icon-ss.png "Android Icon") Android 9 to 17</small>
+
+<small>![Icon representing the iOS operating system.](images/ios-icon-ss.png "iOS Icon") iOS 16 to 27</small>
+
+**More details:**
+
+<table style="width: 632px; table-layout: fixed">
+    <tbody class="RegularLightText">
+        <tr>
+            <td style="width:156px;"></td>
+            <td style="width:231px;">Android</td>
+            <td>iOS</td>
+        </tr>
+        <tr>
+            <td style="vertical-align:middle;width:156px;">Target SDK</td>
+            <td style="width:231px;">17 (API Level 37)<br/></td>
+            <td>27.0<br/></td>
+        </tr>
+        <tr>
+            <td style="vertical-align:middle;width:156px;">Tools</td>
+            <td style="width:231px;">Build Tools 37.0.0<br/>
+            Gradle 9.8.2<br/>
+            Android Gradle Plugin 9.5.0<br/>
+            Kotlin 2.2.10<br/>
+            Cordova CLI 13.0.0<br/>
+            <a href="https://github.com/OutSystems/cordova-android/tree/outsystems/15.1.x">Cordova Android 15.1</a></td>
+            <td>Xcode 27.2<br/>
+            CocoaPods 1.17.0<br/>
+            Swift 6.4<br/>
+            Cordova CLI 13.0.0<br/>
+            <a href="https://github.com/OutSystems/cordova-ios/tree/outsystems/8.2.x">Cordova iOS 8.2</a></td>
+        </tr>
+    </tbody>
+</table>
 
 ## Supported
 
