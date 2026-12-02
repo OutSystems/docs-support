@@ -84,3 +84,17 @@ The following table lists the minimum plugin versions that MABS 13 requires. For
 | [Performance Monitoring (Firebase)](https://www.outsystems.com/forge/component-versions/10706) | 2.2.2 or later | 1.4.2 or later |
 | [SSL Pinning](https://www.outsystems.com/forge/component-versions/1873) | 7.1.2 or later | 1.2.4 or later |
 | [Touch ID](https://www.outsystems.com/forge/component-versions/1431) | 3.5.1 or later | 1.4.1 or later |
+
+## Breaking changes { #breaking-changes }
+
+Here's the list of breaking changes that apply to MABS 13 for building **Cordova** apps on iOS.
+
+* The iOS project layout changed, and it may impact custom plugin hooks:
+    * The app folder is always `platforms/ios/App/`, the Xcode project is always `App.xcodeproj`, and the Info.plist file is always `App/App-Info.plist`, instead of being named after the app.
+    * CordovaLib moved to `platforms/ios/packages/cordova-ios/CordovaLib/`.
+    * Hooks that build a path from the app name, patch CordovaLib at the old location, or set up their own bridging header no longer work. Plugins that declare `<header-file type="BridgingHeader">` in `plugin.xml` aren't affected. Hooks that must work on both MABS 12 and MABS 13 must check which path exists.
+* The `xcode` module is no longer available at the project root. Hooks that call `require("xcode")` may fail.
+* `CDVWebViewEngine` is no longer public. Plugins that import `<Cordova/CDVWebViewEngine.h>` don't compile.
+* `OSWKWebViewEngine` is no longer available. Plugins that reference this class don't compile.
+* iOS no longer calls the AppDelegate for URL and universal link events. Plugins that implement `application:openURL:options:` or `application:continueUserActivity:restorationHandler:` must listen for `CDVPluginHandleOpenURLNotification` and `CDVPluginContinueUserActivityNotification` instead.
+* Setting the `scheme` preference to a value other than `outsystems` prevents the app from loading.
