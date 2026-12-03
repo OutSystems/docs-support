@@ -4077,6 +4077,9 @@ knowledge-needs:
     - name: Add SOAP header
       id: add-soap-header
       description: Wants to add a custom SOAP header to consumed SOAP requests in OutSystems 11 by creating an Integration Studio extension with a WCF endpoint behavior and message inspector and calling it from the OnBeforeRequestAdvanced callback, so that the generated requests include the custom header.
+    - name: Enable MTOM
+      id: enable-mtom
+      description: Wants to enable MTOM binary encoding for consumed SOAP web service requests in OutSystems 11 by creating an Integration Studio extension and invoking it from the OnBeforeRequestAdvanced callback, so that binary message content is transmitted efficiently.
     - name: Customize web references
       id: customize-web-references
       description: Wants to customize OutSystems 11 Web Reference requests with
@@ -4432,6 +4435,15 @@ knowledge-needs:
         through Data Fabric, including stage mapping, security, lifecycle,
         limitations, prerequisites, performance, and licensing, so they can
         plan the integration.
+    - name: O11-ODC data interoperability
+      id: o11-odc-interoperability
+      description: Wants to connect OutSystems 11 and ODC to expose O11 data for
+        use in ODC apps, so that they can reuse existing business data across
+        the platforms.
+    - name: Extend O11 apps with ODC-hosted AI
+      id: extend-o11-apps-with-odc-hosted-ai
+      description: Wants to extend an OutSystems 11 app with AI capabilities
+        hosted in ODC, so that the app can use ODC AI features.
     - name: O11-ODC version needs
       id: o11-odc-version-needs
       description: Wants to identify the minimum LifeTime, Platform Server,
@@ -15851,11 +15863,18 @@ knowledge-needs:
       agents, the OutSystems Model, and the compiler work together under the
       hood, so that they can decide whether it fits their use case.
   - name: Apply AI with low-code
-    id: apply-ai-with-low-code
-    description: Wants to understand how generative AI and agentic AI combine
-      with low-code to accelerate innovation, streamline operations, and
-      enhance customer experience in banking, so they can evaluate similar
-      approaches for their organization.
+    subtopics:
+    - name: Apply AI with low-code
+      id: apply-ai-with-low-code
+      description: Wants to understand how generative AI and agentic AI combine
+        with low-code to accelerate innovation, streamline operations, and
+        enhance customer experience in banking, so they can evaluate similar
+        approaches for their organization.
+    - name: Build agentic apps
+      id: build-agentic-apps
+      description: Wants to understand how to design an OutSystems app that uses an AI
+        agent to automate a defined business workflow with low-code, so they can
+        evaluate whether agentic development fits their organization.
   - name: Agentic AI strategy
     id: agentic-ai-strategy
     description: Wants to assess an organization's readiness for adopting agentic AI
@@ -16027,6 +16046,21 @@ knowledge-needs:
     - name: Understand agents and apps
       id: understand-agents-and-apps
       description: Wants to understand how ODC agents and agentic apps differ as objects, including where they are built, how they are extended, how callers invoke them, and how they deploy, so they can choose the right model for an agentic use case.
+    - name: Build RAG question-answering assistant
+      id: build-rag-assistant
+      description: Wants to build a context-aware OutSystems assistant that
+        retrieves relevant information from a knowledge source to answer user
+        questions, so that it can provide grounded responses.
+    - name: Automate meeting scheduling
+      id: automate-meeting-scheduling
+      description: Wants to build an OutSystems assistant that schedules
+        meetings from user requests, so that users can arrange meetings
+        through conversation.
+    - name: Capture assistant notes
+      id: capture-assistant-notes
+      description: Wants to build an OutSystems assistant that captures and
+        saves notes from user conversations, so that users can retrieve them
+        later.
     - name: Choose agent call context
       id: choose-agent-call-context
       description: Wants to choose whether to call a published ODC agent from an app or a workflow based on where the surrounding process runs and whether the call needs synchronous or asynchronous behavior, so that they can integrate agent calls in the appropriate execution context.
@@ -18153,6 +18187,16 @@ knowledge-needs:
         and processing resources to adding plugins, signing keys, and producing
         the platform package, so they can follow the native package generation
         flow.
+    - name: Optimize Android code
+      id: optimize-android-code
+      description: Wants to configure Android code optimization for an OutSystems
+        mobile app, including shrinking, optimization, and obfuscation, so that
+        the app meets store requirements and remains functional.
+    - name: Add R8 keep rules
+      id: r8-keep-rules
+      description: Wants to configure Android keep rules for code that R8 reaches
+        indirectly, so that optimized mobile builds retain required classes,
+        methods, and fields without disabling optimization.
     - name: Choose mobile framework
       id: choose-mobile-framework
       description: Wants to choose Cordova or Capacitor when creating a mobile package in
@@ -18500,6 +18544,18 @@ knowledge-needs:
   - name: MABS release notes
     id: mabs-release-notes
     subtopics:
+    - name: MABS 13 upgrade overview
+      id: mabs-13-upgrade-overview
+      description: Wants to understand what's new in MABS 13, including iOS and
+        Android SDK updates, supported mobile frameworks, default build
+        behaviors, and minimum plugin versions, so that they can plan whether
+        and how to upgrade their mobile app's build service version.
+    - name: MABS 13 breaking changes
+      id: mabs-13-breaking-changes
+      description: Wants to understand the breaking changes introduced in MABS
+        13 for Cordova iOS apps, including project layout, native module, web
+        view engine, and URL event changes, so that they can update their app
+        and plugins before or after upgrading the MABS version.
     - name: MABS 12 upgrade overview
       id: mabs-12-upgrade-overview
       description: Wants to understand what's new in MABS 12, including new
@@ -19291,6 +19347,12 @@ knowledge-needs:
       description: 'Wants to configure the `access` extensibility configuration entry for a
         mobile app when they need to allowlist domains, block HTTP by allowing only HTTPS
         origins, or set the iOS-only optional fields that control ATS behavior.'
+    - name: Allow WebView navigation
+      id: allow-webview-navigation
+      description: Wants to configure the `network.allowNavigation` extensibility
+        configuration for a mobile app when content from other hosts must load in the
+        main WebView, so that selected HTTP or HTTPS hosts open inside the app while
+        other navigation uses the device browser.
     - name: Custom splash screens
       id: custom-splash-screens
       description: Wants to customize a mobile app's native splash screen by packaging the
@@ -20366,33 +20428,13 @@ knowledge-needs:
         confirm it's valid, re-exporting it as a PNG in the required dimensions,
         and updating the app's splash screen configuration, so that the mobile
         app package generates successfully.
-    - name: Adaptive icon image size error
-      id: adaptive-icon-image-size-error
-      description: 'Wants to resolve the OS-MABS-PRJ-40005 "Image for adaptive
-        icon <Layer> must be square and at least 432x432 pixels, but is
-        <Actual>." error, caused by an Android adaptive icon layer image that
-        isn''t square or is a raster image smaller than 432 x 432 px, by
-        replacing it with a square SVG image or a square raster image of at
-        least 432 x 432 px, so that the mobile app package generates
-        successfully.'
-    - name: Layered icon file error
-      id: layered-icon-file-error
-      description: 'Wants to resolve the OS-MABS-PRJ-40006 "The iOS layered
-        icon couldn''t be used: <Reason>" error, caused by a compressed Icon
-        Composer file that is damaged, contains no .icon folder or more than
-        one, or contains an invalid .icon folder, by compressing a single
-        .icon folder saved by Icon Composer and importing it again, so that
-        the mobile app package generates successfully.'
     - name: Invalid project config error
       id: invalid-project-config-error
       description: 'Wants to resolve the OS-MABS-PRJ-50001 "The project
         configuration is invalid. If the problem persists, open a support
-        case." error, caused by a missing app icon or adaptive icon layer
-        image, or by an internal configuration file with invalid content, by
-        correcting the image references in the icons build configuration,
-        regenerating the app package, or contacting OutSystems Support if the
-        problem persists, so that the mobile app package generates
-        successfully.'
+        case." error, by regenerating the app package or contacting
+        OutSystems Support if the problem persists, so that the mobile app
+        package generates successfully.'
     - name: Splash image resize error
       id: splash-image-resize-error
       description: 'Wants to resolve the OS-MABS-PRJ-50002 "An error occurred
