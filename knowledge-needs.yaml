@@ -4669,7 +4669,7 @@ knowledge-needs:
         generate the ZIP file with the provided script, and prepare it for upload
         to ODC Portal, so they can publish the custom C# logic.
     - name: Consume SOAP in library
-      id: consume-soap-in-library
+      id: consume-soap-in-library-odc
       description: Wants to consume a SOAP web service from a C# external library
         in ODC by generating a WCF client from a WSDL, implementing SDK interfaces
         and actions, and publishing the library, so they can expose SOAP operations
@@ -4803,13 +4803,12 @@ knowledge-needs:
         constraints, so they can design external libraries that behave
         correctly in ODC.
     - name: Consume via extension
-      id: consume-webservice-via-extension
-      description: Wants to consume a Web Service that can't be natively imported
-        into OutSystems, by creating an Extension in Integration Studio with an
-        Action per method, building a matching data model, importing the WSDL
-        via Visual Studio's Add Web Reference dialog, and implementing the action
-        to call the generated proxy class, so that Service Studio can call the
-        Web Service like a built-in action, in OutSystems 11.
+      id: consume-webservice-via-extension-o11
+      description: Wants to consume a Web Service that cannot be natively imported
+        into OutSystems by wrapping it in an OutSystems 11 extension, mapping its
+        operations and data types to extension actions and structures, and
+        implementing the generated client in custom code, so that Service Studio
+        can call it like a built-in action.
     - name: Define extension elements
       id: define-extension-elements
       description: Wants to define an extension's actions, structures, entities,
@@ -24855,14 +24854,21 @@ knowledge-needs:
         servers, increasing security and traceability, and ensuring high availability
         through load balancing and failover, so they can justify adopting a reverse
         proxy in their OutSystems architecture.
-    - name: Reverse proxy scenarios
-      id: reverse-proxy-scenarios
-      description: Wants to determine which reverse proxy configurations to combine
-        (SSL offloading, end-to-end SSL, header manipulation with referenced content
-        exposure, URL rewriting, keep-alive timeout adjustment) for common OutSystems
-        deployment scenarios such as plain HTTP redirection, end-to-end HTTPS, SSL
-        offload, and multi-app path-based routing, so they can implement the correct
-        configuration set for their specific setup.
+    - name: Configure HTTP to HTTPS redirection
+      id: configure-http-to-https-redirection
+      description: Wants to choose compatible reverse proxy capabilities and settings
+        for redirecting HTTP requests to HTTPS in an OutSystems deployment, so they
+        can enforce secure access without breaking generated URLs.
+    - name: Configure end-to-end HTTPS
+      id: configure-end-to-end-https
+      description: Wants to choose compatible reverse proxy capabilities and settings
+        for preserving HTTPS from the client to the OutSystems application, so they
+        can secure traffic across the entire deployment path.
+    - name: Configure multi-app path-based routing
+      id: configure-multi-app-path-routing
+      description: Wants to choose compatible reverse proxy capabilities and settings
+        for routing multiple OutSystems applications by URL path, so each application
+        and its dependent resources remain reachable under the intended public address.
     - name: Environment addresses
       id: environment-addresses
       description: Wants to configure hostname, deployment-zone, and LifeTime
