@@ -18,7 +18,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - layered-icon-file-error
+  - invalid-layered-icon
 isautopublish: true
 ---
 
