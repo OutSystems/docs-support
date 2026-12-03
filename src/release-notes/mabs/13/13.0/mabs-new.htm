@@ -1,0 +1,44 @@
+---
+isautopublish: true
+pageprivacy: semi-private
+---
+
+<h2 id="mabs_new" >MABS new</h2>
+<div class="info"><p>This is a preliminary version of the document.</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_mabs_new" >New</h3>
+<ul>
+<li>The Android build of Capacitor apps now succeeds when a Cordova plugin assigns its own <tt>manifestPlaceholders</tt> in Gradle. (RDMR-1175)</li>
+<li>Capacitor apps for Android now accept deeplinks with a lowercase URL scheme. (RDMR-1283)</li>
+<li>Cordova CLI has been updated to version 13.0.0 (RDMR-1419)</li>
+<li>SQLite has been updated to version 3.53.4 (RDMR-1426)</li>
+<li>Minimum JDK has been raised to version 21 (RDMR-1428)</li>
+<li>OutSystems capacitor applications target Android version raised to Android 17, iOS version raised to 27. Minimum supported iOS version raised to 16. (RDMR-1433)</li>
+<li>Normalize reporting of network connection and type according to the MDN specification (RDMR-1434)</li>
+<li>Breaking change: the xml and manifest build actions for Capacitor apps now apply an inject to every node that matches its target, instead of only one of them, and no longer trim whitespace around XML text. (RDMR-1452)</li>
+<li>OutSystems Android release builds of Cordova apps can now use R8 code optimizations through dedicated Extensibility Configurations (RDMR-1608)</li>
+<li>OutSystems Android release builds of Capacitor apps can now use R8 code optimizations through dedicated Extensibility Configurations (RDMR-1609)</li>
+<li>OutSystems Capacitor apps no longer include the @capacitor/status-bar plugin, and the built-in SystemBars plugin now controls the status bar. (RDMR-1652)</li>
+<li>Revamp and improve deep link handling in Cordova applications. (RDMR-1723)</li>
+<li>OutSystems cordova applications now sets <tt>AndroidEdgeToEdge</tt> to <tt>true</tt>. O11 and ODC cordova apps built for Android now draw their content behind the status bar and the navigation bar. </p>
+
+<p>To keep the previous layout, set <tt>AndroidEdgeToEdge = false</tt> in the app's Extensibility Configuration. (RDMR-1749)</li>
+<li>Build actions for Capacitor apps now check each variable's default value against its declared type, and the build fails with an error that names the variable when they don't match. (RDMR-658)</li>
+</ul>
+<h3 id="bug_fixing_mabs_new" >Bug Fixing</h3>
+<ul>
+<li>Fixed an issue that caused Android apps to send logs to the ODC Portal without the application revision. (RDMR-1168)</li>
+<li>Fixed an issue that caused the appName build action to not set the name shown on the Android launcher, and to fail the build with names that contain an apostrophe, in Capacitor apps. (RDMR-1431)</li>
+<li>Fixed an issue that caused Android apps built with Capacitor to crash on startup when launched with an intent that has no action. Launching from the app icon was not affected. (RDMR-1464)</li>
+<li>Improvements to the native OTA mechanism (RDMR-1466)</li>
+<li>Capacitor builds now fail with an error that names the variable when a build action parameter doesn't match its variable's type, instead of converting the value silently. (RDMR-1524)</li>
+<li>Fixed an issue that caused some build log messages of Capacitor apps to appear without the <span class="error">&#91;info&#93;</span> or <span class="error">&#91;warn&#93;</span> tag, and some warnings to be written to the standard error instead of the standard output. (RDMR-1540)</li>
+<li>Fixed an issue that caused iOS mobile apps to stay on the splash screen for one to two minutes before showing the error page. This occurred when the app requested a file that was missing from the installed app and the app couldn't download and store it again, for example when the device was offline or the server no longer had the file. Tapping RELOAD on the error page caused the same wait again. Now, the app shows the error page within a few seconds and RELOAD responds immediately. (RDMR-1546)</li>
+<li>Fixed an issue that caused iOS mobile apps to stay on the splash screen for one to two minutes before showing the error page. This occurred when the app requested a file that was missing from the installed app and the app couldn't download and store it again, for example when the device was offline or the server no longer had the file. Tapping RELOAD on the error page caused the same wait again. Now, the app shows the error page within a few seconds and RELOAD responds immediately. (RDMR-1547)</li>
+<li>Fixed an issue that caused the appName build action to have no effect on Android, while reporting success, when the label in AndroidManifest.xml held plain text. (RDMR-1560)</li>
+<li>Fixed an issue on Android where an app closed at certain moments may damage its saved update and run an outdated version until a newer version is published. (RDMR-1633)</li>
+<li>Fixed an issue where an app closed at certain moments may wrongly consider its update damaged and run an outdated version until a newer version is published. (RDMR-1635)</li>
+</ul>
+
