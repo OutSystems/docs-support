@@ -1,5 +1,5 @@
 ---
-summary: "OS-MABS-PRJ-40003 in OutSystems Developer Cloud (ODC) occurs when Capacitor plugins aren't compatible with the iOS package manager (SPM or CocoaPods)."
+summary: "OS-MABS-PRJ-40003 in OutSystems Developer Cloud (ODC) occurs when plugins aren't compatible with the iOS package manager (SPM or CocoaPods)."
 tags:
   - Capacitor
   - iOS
@@ -30,15 +30,17 @@ isautopublish: true
 
 ## Error message
 
-The error message depends on the iOS package manager for the build:
+The error message depends on the MABS version and the iOS package manager for the build. In MABS 13 and later, the message is one of the following:
 
-* SPM: `One or more Capacitor plugins aren't compatible with SPM. Review build logs for details.`
-* CocoaPods: `One or more Capacitor plugins aren't compatible with CocoaPods. Review build logs for details.`
-* Automatic selection, in MABS 13 and later when **iosPackageManager** is `auto` or isn't set: `One or more Capacitor plugins aren't compatible with automatic iOS package manager resolution. Review build logs for details.`
+* SPM: `One or more plugins aren't compatible with SPM. Review build logs for details.`
+* CocoaPods: `One or more plugins aren't compatible with CocoaPods. Review build logs for details.`
+* Automatic selection, when **iosPackageManager** is `auto` or isn't set: `One or more plugins aren't compatible with automatic iOS package manager resolution. Review build logs for details.`
+
+In MABS 12.1, the message names Capacitor plugins, for example `One or more Capacitor plugins aren't compatible with SPM. Review build logs for details.`
 
 ## Cause
 
-This error occurs when the iOS package manager for the build, Swift Package Manager (SPM) or CocoaPods, doesn't support one or more Capacitor plugins that your app or its mobile libraries use. A plugin supports SPM when it includes a `Package.swift` file, and supports CocoaPods when it includes a `.podspec` file. The build logs identify the incompatible plugins.
+This error occurs when the iOS package manager for the build, Swift Package Manager (SPM) or CocoaPods, doesn't support one or more plugins that your app or its mobile libraries use. In MABS 13 and later, this includes Cordova plugins. A Capacitor plugin supports SPM when it includes a `Package.swift` file, and supports CocoaPods when it includes a `.podspec` file. The build logs identify the incompatible plugins.
 
 ### Cause in MABS 13 and later
 
@@ -73,7 +75,5 @@ Then choose one of the following options:
 * Contact the plugin maintainers to add support for the missing package manager.
 * If you own the plugins, add support for the missing package manager. Otherwise, fork the plugins and modify them.
 * If they aren't required, remove the affected mobile libraries from your app, or remove the incompatible plugins from the mobile libraries that declare them.
-
-If your app includes Cordova plugins, check them before you choose a value. The build log doesn't list Cordova plugins. If a Cordova plugin supports only CocoaPods, set **iosPackageManager** to `cocoapods`.
 
 If the problem persists, create a case with [OutSystems Support](https://www.outsystems.com/support/portal/open-support-case?ErrorCode=OS-MABS-PRJ-40003).
