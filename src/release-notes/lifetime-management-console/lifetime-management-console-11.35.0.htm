@@ -1,0 +1,38 @@
+---
+isautopublish: true
+pageprivacy: public
+---
+
+<h2 id="lifetime_management_console_11.35.0" >LifeTime Management Console 11.35.0</h2>
+<div class="info"><p>Released on Dec 04, 2026</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_lifetime_management_console_11.35.0" >New in LifeTime Management Console 11.35.0</h3>
+<ul>
+<li>The Service Account list and the Service Account details now show each token's expiration date and status, including when a token is about to expire or has already expired. (R11CT-5199)</li>
+<li>You can monitor your Reactive and Mobile apps using performance analytics in LifeTime to understand server-side bottlenecks, client-side performance, and infrastructure impact. This allows you to compare metrics across all your app types in a single interface to identify patterns. This feature is now enabled in your LifeTime and will be active when turning on Monitoring for an environment. </p>
+
+<p>When upgrading to this version, any environment with Monitoring already on will be updated to also enable monitoring for any Reactive and Mobile applications. It will still be necessary to publish any Reactive and Mobile application and apply settings on the environment to the monitoring to become effective and processed by LifeTime Analytics.</p>
+
+<p>Starting now, on Environments with Monitoring enabled, any new reactive and mobile applications created, will have monitoring enabled by default, as it already happens with Web Responsive applications.</p>
+
+<p>You can always turn off the monitoring for specific applications in the LifeTime Analytics configuration page. (R11CT-5285)</li>
+</ul>
+<h3 id="bug_fixing_lifetime_management_console_11.35.0" >Bug Fixing</h3>
+<ul>
+<li>The Platform Server version bundled with LifeTime was upgraded to 11.45.2. (R11CT-5344)</li>
+<li>Upgrading LifeTime now assigns an expiration date to service account tokens that don't have a valid one, instead of removing them. This keeps integrations that still use these tokens working. Check token expiration dates in the Service Account list, and rotate affected tokens before they expire. (RPM-7224) <span class="cattag">Application Lifecycle</span>  <span class="cattag">LifeTime</span> </li>
+<li>Fixed an issue that caused the toggle to appear at the environment level when enabling Analytics for reactive and mobile applications in the Technical Preview page.
+Now, the toggle is active by default, as the feature as reached GA. (RPM-7260) <span class="cattag">Application Lifecycle</span>  <span class="cattag">LifeTime</span> </li>
+<li>Fixed an issue that caused the order of environments to be shown incorrectly in LifeTimeAnalytics configuration screen.
+Now, the order of the environments should appear consistent with other screens. (RPM-7298) <span class="cattag">Application Lifecycle</span>  <span class="cattag">LifeTime</span> </li>
+<li>Fixed an issue that prevented performance metrics for reactive and mobile applications to be collected when enabling monitoring for reactive applications during the technical preview of the feature.
+This occurred when enabling the feature, a separate manual step was necessary in order to enable server side events of being generated.
+Now, when turning on monitoring, the server side events for reactive and mobile applications are also enabled. (RPM-7425) <span class="cattag">Application Lifecycle</span>  <span class="cattag">LifeTime</span> </li>
+<li>Fixed an issue that caused errors when disabling monitoring for an environment with reactive or mobile applications.
+This occurred when using the technical preview of feature that introduces monitoring for reactive and mobile applications in LifeTime.
+Now, disabling and enabling any environment should not cause those errors. (RPM-7507) <span class="cattag">Application Lifecycle</span>  <span class="cattag">LifeTime</span> </li>
+<li>Fixed an issue that caused LifeTime to fail to connect to some environments with a 400 Bad Request error when calling internal endpoints. This occurred in LifeTime 11.34.0 and 11.34.1 with environments on Platform Server 11.45.1 or 11.45.2 (RPM-7524) <span class="cattag">Application Lifecycle</span>  <span class="cattag">LifeTime</span> </li>
+</ul>
+
