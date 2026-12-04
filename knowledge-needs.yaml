@@ -19641,6 +19641,15 @@ knowledge-needs:
         by reviewing and fixing the extensibility configuration or setting
         the referenced Setting''s value, so that the mobile app package
         generates successfully.'
+    - name: Fix invalid preference value
+      id: invalid-preference-value-error
+      description: 'Wants to resolve the OS-MABS-CNF-40007 "Invalid value for
+        preference {0} in your extensibility configurations" error, caused by
+        an Android code optimization preference with an invalid value in the
+        extensibility configuration of an O11 app or its libraries, by
+        setting OSAndroidMinifyEnabled to a JSON boolean and
+        OSAndroidProguardRules to a single-line base64 value, so that the
+        mobile app package generates successfully.'
     - name: Invalid preference key
       id: invalid-preference-key-error
       description: 'Wants to resolve the OS-MABS-PREF-40000 "Preference key
