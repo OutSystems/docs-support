@@ -11,9 +11,8 @@ platform-version: o11,odc
 figma: https://www.figma.com/design/TzqCbVlN2j4nadunA7q8VU/Licensing?node-id=1501-240&t=mzZFQ3QLMCu85O07-1
 audience:
   - Developer
-  - Front-end developer
-  - Tech lead
   - Architect
+  - Tech lead
 outsystems-tools:
   - service studio
   - odc studio
