@@ -1,0 +1,25 @@
+---
+isautopublish: true
+pageprivacy: semi-private
+---
+
+<h2 id="odc_studio_1.7.36" >ODC Studio 1.7.36</h2>
+<div class="info"><p>This is a preliminary version of the document.</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_odc_studio_1.7.36" >New in ODC Studio 1.7.36</h3>
+<ul>
+<li>Apps based on the new OutSystems UI theme now get the primary color design tokens generated from the app's primary color. (RDEV-10513)</li>
+<li>Mentor now shows a banner explaining that the Mentor Use permission is required when a developer without it sends a message. (RDEV-10554)</li>
+<li>Improved the performance of opening the Library Updates dialog and of updating libraries in ODC Studio. (RDEV-10773)</li>
+</ul>
+<h3 id="bug_fixing_odc_studio_1.7.36" >Bug Fixing</h3>
+<ul>
+<li>Fixed several visual issues with icons, including icons that had low contrast in the Dark theme. (RDEV-10081)</li>
+<li>Fixed an issue that let dragged elements reference missing apps or libraries, or ones that don't share with the target. Now, the drop is blocked and a message names each element that can't be referenced and why. (RDEV-10495)</li>
+<li>Fixed an issue where dropping widgets led to position issues. (RDEV-10807)</li>
+<li>Fixed an issue that showed a communication error dialog to developers after logging in to ODC Studio when the organization's model features couldn't be retrieved, as on certain Full Runtime Self-Hosted tenants. Login now completes with no dialog, and the model features are fetched again silently when an app is opened or created. (RDPIM-4502)</li>
+<li>Fixed an issue that caused clicking a Dropdown widget in the canvas to select the widget that contains it. Now, the Dropdown is selected. (RPM-7526)</li>
+</ul>
+
