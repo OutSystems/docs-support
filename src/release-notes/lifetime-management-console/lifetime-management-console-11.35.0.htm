@@ -36,3 +36,9 @@ Now, disabling and enabling any environment should not cause those errors. (RPM-
 <li>Fixed an issue that caused LifeTime to fail to connect to some environments with a 400 Bad Request error when calling internal endpoints. This occurred in LifeTime 11.34.0 and 11.34.1 with environments on Platform Server 11.45.1 or 11.45.2 (RPM-7524) <span class="cattag">Application Lifecycle</span>  <span class="cattag">LifeTime</span> </li>
 </ul>
 
+<h3>Known issues</h3>
+<ul>
+<li>LifeTime 11.35.0 may intermittently fail to connect to environments running Platform Server 11.45.1 or 11.45.2.
+Starting with LifeTime 11.35.0, LifeTime reduces the impact of these failures automatically.
+Platform Server 11.46.0 will include the full fix.</li>
+</ul>
