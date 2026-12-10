@@ -782,6 +782,25 @@
         - href: error/plug/os-plug-kstr-0016.md
         - href: error/plug/os-plug-kstr-0017.md
         - href: error/plug/os-plug-kstr-0018.md
+        - href: error/plug/os-plug-fcms-0001.md
+        - href: error/plug/os-plug-fcms-0002.md
+        - href: error/plug/os-plug-fcms-0003.md
+        - href: error/plug/os-plug-fcms-0004.md
+        - href: error/plug/os-plug-fcms-0005.md
+        - href: error/plug/os-plug-fcms-0006.md
+        - href: error/plug/os-plug-fcms-0007.md
+        - href: error/plug/os-plug-fcms-0009.md
+        - href: error/plug/os-plug-fcms-0012.md
+        - href: error/plug/os-plug-fcms-0014.md
+        - href: error/plug/os-plug-fcms-0015.md
+        - href: error/plug/os-plug-fcms-0016.md
+        - href: error/plug/os-plug-fcms-0017.md
+        - href: error/plug/os-plug-fcms-0018.md
+        - href: error/plug/os-plug-fcms-0019.md
+        - href: error/plug/os-plug-fcms-0020.md
+        - href: error/plug/os-plug-fcms-0021.md
+        - href: error/plug/os-plug-fcms-0022.md
+        - href: error/plug/os-plug-fcms-0023.md
 
     # Authentication and authorization
     - href: error/identity/intro.md
