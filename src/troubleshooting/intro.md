@@ -22,7 +22,7 @@ isautopublish: true
 
 # Troubleshooting
 
-In this section, you can find troubleshooting guides and known issues for OutSystems 11 (O11) and OutSystems Developer Cloud (ODC). Use these articles to identify possible causes, understand the impact of an issue, and follow the recommended resolution steps.
+This section contains troubleshooting guides and known issues for OutSystems 11 (O11) and ODC. Use these articles to identify possible causes, understand the impact of an issue, and follow the recommended resolution steps.
 
 If you're dealing with a critical problem in your app, start by looking for articles related to the error message, feature, or component involved. Review the symptoms, causes, and resolution steps carefully, and check whether the issue matches your scenario.
 
