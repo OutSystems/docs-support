@@ -21,6 +21,7 @@ outsystems-tools:
   - platform server
 coverage-type:
   - apply
+  - unblock
 topic:
   - platform-server-failover
 isautopublish: true
