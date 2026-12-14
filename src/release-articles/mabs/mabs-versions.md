@@ -76,7 +76,7 @@ This version can run your apps on:
         <tr>
             <td style="vertical-align:middle;width:156px;">Target SDK</td>
             <td style="width:231px;">17 (API Level 37)<br/></td>
-            <td>27.0<br/></td>
+            <td>27.2<br/></td>
         </tr>
         <tr>
             <td style="vertical-align:middle;width:156px;">Tools</td>
@@ -136,7 +136,7 @@ This version can run your apps on:
         <tr>
             <td style="vertical-align:middle;width:156px;">Target SDK</td>
             <td style="width:231px;">16 (API Level 36)<br/></td>
-            <td>26.0<br/></td>
+            <td>26.2<br/></td>
         </tr>
         <tr>
             <td style="vertical-align:middle;width:156px;">Tools</td>
@@ -196,7 +196,7 @@ This version can run your apps on:
         <tr>
             <td style="vertical-align:middle;width:156px;">Target SDK</td>
             <td style="width:231px;">15 (API Level 35)<br/></td>
-            <td>18.0<br/></td>
+            <td>18.1<br/></td>
         </tr>
         <tr>
             <td style="vertical-align:middle;width:156px;">Tools</td>
