@@ -1,0 +1,19 @@
+---
+isautopublish: true
+pageprivacy: public
+---
+
+<h2 id="mabs_2026-12-14" >MABS 2026-12-14</h2>
+<div class="info"><p>Released on Dec 14, 2026</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_mabs_2026-12-14" > New</h3>
+<ul>
+<li>In iOS OutSystems cordova mobile apps , the OutSystemsNative.Http.getCookies() JavaScript function no longer returns HttpOnly cookies, matching the behavior of document.cookie. Requests that the app sends to the server still include all cookies, so server sessions aren't affected. (RDMR-1802)</li>
+<li>In iOS OutSystems capacitor mobile apps, OutSystemsNative.Http.getCookies() now follows document.cookie behavior: it no longer returns HttpOnly cookies, it responds only to the app's own page and not to iframes, and it returns stored cookies right after the app starts. (RDMR-1803)</li>
+<li>Capacitor's built-in CapacitorHttp and CapacitorCookies plugins are now disabled by default in mobile apps. If your app calls either plugin directly, you can turn it back on by setting <code>"disabled": false</code> for that plugin under <code>plugins</code> in the Extensibility Configurations. Setting <code>"enabled": true</code> alone no longer turns it on. On Android, while CapacitorCookies is disabled, native HTTP requests that plugins make with HttpURLConnection don't include the app's web view cookies. (RDMR-1804)</li>
+</ul>
+
+</ul>
+
