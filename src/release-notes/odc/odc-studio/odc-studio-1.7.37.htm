@@ -1,0 +1,31 @@
+---
+isautopublish: true
+pageprivacy: semi-private
+---
+
+<h2 id="odc_studio_1.7.37" >ODC Studio 1.7.37</h2>
+<div class="info"><p>This is a preliminary version of the document.</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_odc_studio_1.7.37" >New in ODC Studio 1.7.37</h3>
+<ul>
+<li>Fixed an issue that caused ODC Studio to keep a large amount of memory in use after closing app tabs, on some systems. (RDEV-10017)</li>
+<li>Fixed an issue that caused HTTP 429 errors in ODC Studio when portfolio data was requested too often in large tenants. ODC Studio now reuses recently loaded portfolio data when switching between apps, which reduces these requests. (RDEV-10518)</li>
+<li>Fixed an issue that caused the application to report images that loaded or were replaced by a fallback as failed. (RDEV-10527)</li>
+<li>Improved the performance of checking and updating library references when opening an app or library in ODC Studio, reducing delays to user operations. (RDEV-10782)</li>
+</ul>
+<h3 id="bug_fixing_odc_studio_1.7.37" >Bug Fixing</h3>
+<ul>
+<li>Fixed an issue where the borders of the indexes panels in the entity editor appeared very light in the light theme and did not match the other panels. (RDEV-10075)</li>
+<li>Fixed an issue that allowed the properties panel to be resized so far that the editor canvas became too narrow to use when the toolbox was expanded. (RDEV-10078)</li>
+<li>Fixed an issue that prevented icons from being converted when an app's default theme was changed to a theme with a different icon library. This occurred in flows that don't have their own theme. (RDEV-10855)</li>
+<li>Fixed an issue that prevented widgets added to the Bottom Content of a Popover Menu from showing in the preview. This occurred until the Popover Menu was collapsed and expanded again. (RDEV-9814)</li>
+<li>Fixed an issue that caused the outline of a popup to stay in its old position when the content was scrolled while the popup was visible. (RDPIM-4127)</li>
+<li>Fixed an issue that hid the Start debugging button when the Mentor was docked and the panes around the editor were widened. (RDPIM-4197)</li>
+<li>Fixed an issue that intermittently caused the IDE to crash when opening multiple OML files while the Data Set Editor was active. (RDPIM-4225)</li>
+<li>Fixed an issue that caused the columns of an aggregate's Edit Data grid to shift when a cell entered edit mode. This occurred when editing entity data in ODC Studio. (RDPIM-4253)</li>
+<li>Fixed a small visual flicker when opening the docked Mentor chat. (RDPIM-4455)</li>
+<li>Fixed visual issues when reviewing library updates. (RDPIM-4506)</li>
+</ul>
+
