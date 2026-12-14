@@ -10,6 +10,7 @@ coverage-type:
   - unblock
 audience:
   - Developer
+  - Front-end developer
   - Tech lead
 topic:
   - mabs-6-upgrade-overview
