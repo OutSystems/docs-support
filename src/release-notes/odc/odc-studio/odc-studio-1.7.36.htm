@@ -20,6 +20,7 @@ pageprivacy: public
 <li>Fixed an issue that let dragged elements reference missing apps or libraries, or ones that don't share with the target. Now, the drop is blocked and a message names each element that can't be referenced and why. (RDEV-10495)</li>
 <li>Fixed an issue where dropping widgets led to position issues. (RDEV-10807)</li>
 <li>Fixed an issue that showed a communication error dialog to developers after logging in to ODC Studio when the organization's model features couldn't be retrieved, as on certain Full Runtime Self-Hosted tenants. Login now completes with no dialog, and the model features are fetched again silently when an app is opened or created. (RDPIM-4502)</li>
+<li>Fixed an issue that caused errors when consuming a REST API from an OpenAPI specification with text enums containing numeric-looking values. (RPM-7486)</li>
 <li>Fixed an issue that caused clicking a Dropdown widget in the canvas to select the widget that contains it. Now, the Dropdown is selected. (RPM-7526)</li>
 </ul>
 
