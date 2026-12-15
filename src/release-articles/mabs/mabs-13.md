@@ -11,6 +11,7 @@ audience:
 coverage-type:
   - remember
   - understand
+  - unblock
 tags:
   - Android
   - Capacitor
@@ -67,22 +68,22 @@ The following table lists the minimum plugin versions that MABS 13 requires. For
 | [Barcode](https://www.outsystems.com/forge/component-versions/1403) | 6.1.3 or later | 2.2.3 or later |
 | [Camera](https://www.outsystems.com/forge/component-versions/1390) | 8.0.4 or later | 2.0.5 or later |
 | [Calendar](https://www.outsystems.com/forge/component-versions/1566) | 3.1.6 or later | 2.0.1 or later |
-| [Ciphered Local Storage](https://www.outsystems.com/forge/component-versions/1500) | 3.3.1 or later | 1.2.1 or later |
+| [Ciphered Local Storage](https://www.outsystems.com/forge/component-versions/1500) | 3.3.3 or later | 1.2.3 or later |
 | [Contacts](https://www.outsystems.com/forge/component-versions/1394) | - | 2.0.2 or later |
-| [Cloud Messaging (Firebase)](https://www.outsystems.com/forge/component-versions/12174) | 4.4.9 or later | 3.3.3 or later |
-| [Crash Reporting (Firebase)](https://www.outsystems.com/forge/component-versions/10705) | 2.2.4 or later | 1.5.4 or later |
+| [Cloud Messaging (Firebase)](https://www.outsystems.com/forge/component-versions/12174) | 4.4.11 or later | 3.3.5 or later |
+| [Crash Reporting (Firebase)](https://www.outsystems.com/forge/component-versions/10705) | 2.2.5 or later | 1.5.5 or later |
 | [File](https://www.outsystems.com/forge/component-versions/1633) | 4.1.4 or later | 2.2.3 or later |
 | [File Transfer](https://www.outsystems.com/forge/component-versions/1409) | 3.1.5 or later | 2.2.4 or later |
 | [File Viewer](https://www.outsystems.com/forge/component-versions/1606) | 3.0.6 or later | 2.1.4 or later |
-| [Health & Fitness](https://www.outsystems.com/forge/component-versions/11715) | 3.0.3 or later | 2.0.3 or later |
+| [Health & Fitness](https://www.outsystems.com/forge/component-versions/11715) | 3.0.4 or later | 2.0.4 or later |
 | [Haptics](https://www.outsystems.com/forge/component-overview/22851/haptics-plugin-odc) | - | 1.2.1 or later |
-| [Key Store](https://www.outsystems.com/forge/component-versions/1550) | 2.5.1 or later | 1.4.1 or later |
+| [Key Store](https://www.outsystems.com/forge/component-versions/1550) | 2.5.3 or later | 1.4.3 or later |
 | [Keyboard](https://www.outsystems.com/forge/component-overview/22852/keyboard-plugin-odc) | - | 1.2.1 or later |
-| [InAppBrowser](https://www.outsystems.com/forge/component-versions/1558) | 4.0.4 or later | 3.0.3 or later |
+| [InAppBrowser](https://www.outsystems.com/forge/component-versions/1558) | 4.1.1 or later | 3.1.1 or later |
 | [Local Notifications](https://www.outsystems.com/forge/component-overview/1541/local-notifications-plugin) | - | 1.0.5 or later |
 | [Location](https://www.outsystems.com/forge/component-overview/1395/location-plugin) | 6.2.3 or later | 2.3.4 or later |
 | [OneSignal](https://www.outsystems.com/forge/component-versions/2119) | 3.8.3 or later | 1.2.3 or later |
-| [Payments](https://www.outsystems.com/forge/component-versions/13678) | 1.2.9 or later | 1.2.1 or later |
+| [Payments](https://www.outsystems.com/forge/component-versions/13678) | 1.2.10 or later | 1.2.2 or later |
 | [Performance Monitoring (Firebase)](https://www.outsystems.com/forge/component-versions/10706) | 2.2.2 or later | 1.4.2 or later |
 | [SSL Pinning](https://www.outsystems.com/forge/component-versions/1873) | 7.1.2 or later | 1.2.4 or later |
 | [Touch ID](https://www.outsystems.com/forge/component-versions/1431) | 3.5.1 or later | 1.4.1 or later |
