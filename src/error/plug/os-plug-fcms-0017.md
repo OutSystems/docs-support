@@ -21,7 +21,8 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-bigquery-or-clear-notifications-error
+  - fcm-platform-action-android-error
+  - fcm-platform-action-ios-error
 isautopublish: true
 ---
 

@@ -20,7 +20,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-set-badge-error
+  - fcm-set-badge-ios
 isautopublish: true
 ---
 

@@ -20,7 +20,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-clear-pending-notifications-error
+  - fcm-pending-cleanup-error
 isautopublish: true
 ---
 

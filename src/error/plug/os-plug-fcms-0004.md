@@ -20,7 +20,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-delete-token-error
+  - fcm-token-deletion-error
 isautopublish: true
 ---
 

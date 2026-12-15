@@ -21,7 +21,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-send-local-notification-error
+  - local-notification-error
 isautopublish: true
 ---
 

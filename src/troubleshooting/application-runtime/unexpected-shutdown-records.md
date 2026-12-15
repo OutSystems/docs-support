@@ -19,6 +19,7 @@ coverage-type:
   - understand
   - unblock
 topic:
+  - shutdown-records
 isautopublish: true
 ---
 
