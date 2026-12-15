@@ -20,19 +20,29 @@ topic:
 isautopublish: true
 ---
 
-# How to change your OutSystems community password
+# Change your OutSystems community password
 
-Your OutSystems community account is the single login for the OutSystems Community, [ODC Personal Edition](https://www.outsystems.com/personaledition/), and [O11 Personal Environment](https://www.outsystems.com/Portal/Trial_Portal). When you change your community account password, it changes for all three.
+Your OutSystems community account is the single login for the OutSystems community, [ODC Personal Edition](https://www.outsystems.com/personaledition/), and [O11 Personal Environment](https://www.outsystems.com/Portal/Trial_Portal). When you change your community account password, it changes for all three.
+
+<div class="info" markdown="1">
+
+If you created your community account with Google, the steps on this page don't apply, because the account has no community password. If you select **Forgot password?** for that account, you receive an email that says to manage the password in your Google account.
+
+</div>
 
 To change your password, follow these steps:
 
 1. Log in to the OutSystems website with your community account.
 
-    **Note:** If you forgot your password, select [Forgot password?](https://www.outsystems.com/home/RequestPassword.aspx) on the login page.
+    <div class="info" markdown="1">
+
+    If you forgot your password, click [Forgot password?](https://www.outsystems.com/home/RequestPassword.aspx) on the login page.
+
+    </div>
 
 1. In your profile menu, select **Settings**.
 
-    ![Screenshot of the OutSystems Community profile menu with the Settings option highlighted.](images/change-password-profile-menu-pl.png "Profile menu")
+    ![Screenshot of the OutSystems community profile menu with the Settings option highlighted.](images/change-password-profile-menu-pl.png "Community Profile Menu")
 
 1. Select the **More options** icon, then select **Reset Password**.
 
