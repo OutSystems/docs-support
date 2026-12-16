@@ -20,7 +20,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-empty-notification-title
+  - fcm-empty-title-error
 isautopublish: true
 ---
 
