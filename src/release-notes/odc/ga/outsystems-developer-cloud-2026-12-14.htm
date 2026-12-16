@@ -11,10 +11,14 @@ pageprivacy: public
 <h3 id="new_in_outsystems_developer_cloud_2026-12-14" > New</h3>
 <ul>
 <li>You can now manage Knowledge Bases at runtime from your apps and agents or outside the platform. Use the new APIs to upload and delete files, and to create, get, list, update, and delete Knowledge Bases. Each call affects only the environment it runs in, and changes may take some time to appear in search results. (RDAN-3952)</li>
+<li>Improved how Mentor styles apps that use OutSystems UI 3.0. (RDCAG-437)</li>
+<li>Mentor now follows the sharing rules of public elements: it finds and adds only the public elements shared with the app you're working on, and it respects asset portfolio limits, so the references it adds no longer fail when you publish. (RDCAG-607)</li>
 <li>When something breaks in production, developers can now do a hotfix of the revision running there, validate it in a non-production stage, and then promote it, without touching or blocking the work the rest of the team has in progress in the development stage. See <a href="https://www.outsystems.com/tk/redirect?g=f75072a7-51b5-479b-b5d1-1c2184885659">Production hotfixes</a> for more details. (RPOR-30418)</li>
 <li>You can now govern how data and logic are shared across your organization. <b>Shareable elements</b> introduces a new way to share: developers declare what can be reused by marking an element <b>Shareable</b> (replacing Public), while architects and organization managers control which assets, including apps and agents, can consume it through sharing rules created in the ODC Portal. Existing apps continue to work as they do today: every Public element becomes Shareable, with a default organization-wide rule that preserves existing references.<br/> (RPOR-30630)</li>
 <li>Previously, adding an asset (such as an app or a library) to a team required the <b>Manage teams</b> permission. With this release, in both ODC Portal and ODC Studio, Users who are members of a team can now assign an asset to that team without the <b>Manage teams</b> permission, as long as: <ul><li>They created the asset.</li> <li>The asset doesn't belong to any team yet.</li> <li>They are a member of the team they're adding it to.</li></ul> Users with the <b>Manage teams</b> permission continue to be able to manage every team in the organization. (RPOR-31572)</li>
 </ul>
-
+<h3 id="bug_fixing_outsystems_developer_cloud_2026-12-14" >Bug Fixing</h3>
+<ul>
+<li>OutSystems MCP: Fixed an issue that caused Claude Desktop's Upload plugin and the Claude plugin directory to refuse versions 2.0.0 to 2.2.0 of the OutSystems plugin, so its skills couldn't be loaded in a Claude chat. (RDEV-10937)</li>
 </ul>
 
