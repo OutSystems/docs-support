@@ -88,6 +88,15 @@ The following table lists the minimum plugin versions that MABS 13 requires. For
 | [SSL Pinning](https://www.outsystems.com/forge/component-versions/1873) | 7.1.2 or later | 1.2.4 or later |
 | [Touch ID](https://www.outsystems.com/forge/component-versions/1431) | 3.5.1 or later | 1.4.1 or later |
 
+The following table lists the plugins that MABS 13 supports and their minimum supported versions. OutSystems recommends using the version available on the Forge. For more details, select the plugin name on the Forge.
+
+| Plugin | Supported minimum version for O11 | Supported minimum version for ODC |
+| --- | --- | --- |
+| [Calendar](https://www.outsystems.com/forge/component-versions/1566) | 4.0.0 or later | 2.0.1 or later |
+| [Contacts](https://www.outsystems.com/forge/component-versions/1394) | 5.0.0 or later | 2.0.2 or later |
+| [Keyboard](https://www.outsystems.com/forge/component-overview/22852/keyboard-plugin-odc) | - | 1.2.2 or later |
+| [Local Notifications](https://www.outsystems.com/forge/component-overview/1541/local-notifications-plugin) | 8.0.0 or later | 2.0.0 or later |
+
 ## Breaking changes { #breaking-changes }
 
 ### Capacitor apps { #breaking-changes-capacitor }
