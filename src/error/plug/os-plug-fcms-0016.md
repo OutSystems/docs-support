@@ -21,7 +21,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-fetch-pending-notifications-error
+  - fcm-pending-fetch-error
 isautopublish: true
 ---
 

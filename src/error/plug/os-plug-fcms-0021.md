@@ -20,7 +20,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-apns-token-not-available
+  - apns-token-availability
 isautopublish: true
 ---
 

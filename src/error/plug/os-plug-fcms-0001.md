@@ -21,7 +21,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-register-device-error
+  - fcm-registration-error
 isautopublish: true
 ---
 
