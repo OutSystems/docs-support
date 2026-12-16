@@ -20,7 +20,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-permission-request-error
+  - fcm-permission-error
 isautopublish: true
 ---
 

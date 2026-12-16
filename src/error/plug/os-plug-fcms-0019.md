@@ -20,7 +20,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fcm-get-badge-not-available
+  - fcm-badge-availability
 isautopublish: true
 ---
 
