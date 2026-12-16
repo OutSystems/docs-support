@@ -10,8 +10,21 @@ pageprivacy: public
 <style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
 <h3 id="new_in_outsystems_developer_cloud_2026-12-10" > New</h3>
 <ul>
-<li>Revamp and improve deep link handling in Cordova applications. (RDMR-1723)</li>
-</ul>
+<li>OutSystems MCP: AI assistants using the OutSystems plugin now attach files, such as screenshots, designs and requirement documents, to their Mentor prompts when a description alone would lose detail. The Design to App (Beta) skill uses this to send your design files to Mentor, so the screens it builds match the design more closely. (RDCAG-293)</li>
+<li>Mentor can now answer questions that span several apps and libraries: it searches private and public elements across your apps, finds apps by part of their name, and checks what each app depends on. (RDCAG-563)</li>
+<li>OutSystems MCP: Starting with version 2.0.0, the OutSystems plugin for Claude Code no longer registers the OutSystems MCP server. After updating, register it once on each machine, or let the OutSystems skill do it on your next OutSystems request. Tool names change back to the mcp_<em>outsystems</em><em>app_list form, so update any permission rules or hooks written for names such as mcp</em><em>plugin_outsystems_outsystems</em>_app_list. Design to App is now a separate plugin, outsystems-design-to-app, in Claude Code and Claude Desktop. For the steps, refer to <a href="https://github.com/OutSystems/outsystems-mcp#install---claude-code">Install - Claude Code</a>. (RDEV-10938)</li>
+<li>OutSystems MCP: Removed the deprecated mentor_load_asset and mentor_create_asset tools. To work on an app or create one, name it in your mentor_prompt request. (RDMOR-4738)</li>
+<li>Improved deep link handling in Cordova apps: they navigate to the deep link URL by default, or call window.handleOpenURL when the app defines it.</p>
 
+<p>BREAKING CHANGE: The DeepLinksHandlerType preference and the deeplinksHandler property no longer have any effect, and only deep links with the app's URL scheme and the app name as the host are handled. (RDMR-1723)</li>
+</ul>
+<h3 id="bug_fixing_outsystems_developer_cloud_2026-12-10" >Bug Fixing</h3>
+<ul>
+<li>Fixed an issue that caused Mentor to stop responding when you attached a very large image, such as a full-page screenshot. (RDCAG-501)</li>
+<li>Fixed an issue that caused a Mentor conversation to lose a reply when saving it failed for a few seconds. (RDCAG-571)</li>
+<li>OutSystems MCP: Fixed an issue that caused extlib_download_source to always fail, so you couldn't download the source code of an external library. (RDEV-10570)</li>
+<li>OutSystems MCP: Added the portfolio_list tool, which lists your asset portfolios with their keys and names, so AI assistants can tell apart environments that share a name, such as two Development environments. (RDEV-10578)</li>
+<li>OutSystems MCP: Fixed an issue that caused app_logs and app_traces to return data from the wrong environment when environments in different asset portfolios shared a stage name, such as Development. (RDEV-10896)</li>
+<li>OutSystems MCP: Fixed an issue that could cause a slow Mentor tool call to run twice, so Mentor made a change the AI assistant never heard about or refused the prompt because a turn was already running. (RDMOR-4828)</li>
 </ul>
 
