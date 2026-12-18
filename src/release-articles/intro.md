@@ -1,10 +1,23 @@
 ---
 summary: OutSystems platform release notes covering ODC, O11, Platform Server, ODC Studio, and cloud services like MABS and AI Mentor Studio.
 tags:
+  - AI
+  - Mentor Studio
+  - Mobile app
+  - Platform Server
+  - Workflows
 locale: en-us
 guid: c2f21145-4392-4501-a5dc-cb16270164e3
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
+coverage-type:
+  - remember
+audience:
+  - Developer
+  - Front-end developer
+  - Tech lead
+  - Platform administrator
+isautopublish: true
 ---
 
 # Release notes
@@ -36,7 +49,7 @@ OutSystems provides cloud services that enable additional functionality to accel
 | [AI Mentor Studio](../release-notes/ai-mentor-studio/ai-mentor-studio.md) | [Monitor technical debt](https://success.outsystems.com/Documentation/11/Managing_the_Applications_Lifecycle/Manage_technical_debt) |
 | [Integration Builder](../release-notes/integration-builder/integration-builder.md) | [Implement complex integrations](https://success.outsystems.com/Documentation/11/Extensibility_and_Integration/Integration_Builder) |
 | [Experience Builder](../release-notes/experience-builder/experience-builder.md) | [Create prototypes for pixel-perfect mobile apps with great UX.](https://success.outsystems.com/Documentation/Experience_Builder/Introduction_to_Experience_Builder) |
-| [Workflow Builder](../release-notes/workflow-builder/workflow-builder.md) | [Allow cross-functional teams to build apps through an easy-to-use wizard, while ensuring IT remains in full control.](https://success.outsystems.com/Documentation/11/Developing_an_Application/Create_case_management_and_workflow_apps/Create_workflow_apps_with_Workflow_Builder) |
+| [Workflow Builder](../release-notes/workflow-builder/workflow-builder.md) | [Allow cross-functional teams to build apps through an easy-to-use wizard, while ensuring IT remains in full control.](https://success.outsystems.com/Documentation/11/Developing_an_Application/Create_case_management_and_workflow_apps/Create_workflow_apps_with_Workflow_Builder) Workflow Builder is scheduled for shutdown on February 1, 2027. |
 
 ## OutSystems 10
 
