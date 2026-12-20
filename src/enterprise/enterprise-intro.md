@@ -4,7 +4,7 @@ locale: en-us
 app_type: traditional web apps, mobile apps, reactive web apps
 platform-version: o11
 figma:
-summary: OutSystems 11 (O11) enterprise capabilities, including scalability, integrations, and deployment strategies for large-scale application development.
+summary: OutSystems 11 (O11) enterprise customers and topics covering Platform Server, deployment, infrastructure, and troubleshooting.
 tags:
   - Deploy
   - Infrastructure

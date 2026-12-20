@@ -1,5 +1,5 @@
 ---
-summary: Explore articles on developing secure OutSystems applications and addressing known vulnerabilities.
+summary: OutSystems platform security articles cover secure app development and known vulnerabilities across O11 and ODC.
 tags:
   - Security
 locale: en-us
