@@ -3,6 +3,7 @@ summary: OS-PLUG-FLTR-0006 error on Android means the OutSystems platform file t
 tags:
   - Android
   - Cordova
+  - File Storage
   - Mobile app
   - Plugins
   - Security
