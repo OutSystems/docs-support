@@ -1,0 +1,30 @@
+---
+isautopublish: true
+pageprivacy: semi-private
+---
+
+<h2 id="platform_server_11.46.0" >Platform Server 11.46.0</h2>
+<div class="info"><p>This is a preliminary version of the document.</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_platform_server_11.46.0" >New in Platform Server 11.46.0</h3>
+<ul>
+<li>Updated System.Security.Cryptography.Xml library bundled with the platform from version 10.0.10 to version 10.0.13. (R11BCT-726)</li>
+<li>Upgraded Erlang to version 29.1.2, addressing security vulnerabilities. Upgraded RabbitMQ to version 4.4.1. (R11BCT-781)</li>
+<li>The Platform Server installer no longer installs Microsoft Visual C++ 2010 x64 Redistributable.
+Platform Server 11.24.0 and later does not depend on it. The SAP connector and the SEO ISAPI
+filter use the Microsoft Visual C++ 2015-2022 Redistributable (x64), which is already a required
+prerequisite. Upgrading does not remove an existing Visual C++ 2010 installation. You can
+uninstall it if no other software on the server requires it. (R11DT-4401)</li>
+</ul>
+<h3 id="bug_fixing_platform_server_11.46.0" >Bug Fixing</h3>
+<ul>
+<li>Fixed an issue where granting a role to an inactive user who already held that role caused a duplicate key error. The action now completes successfully. (RPM-1496) <span class="cattag">Application Runtime</span>  <span class="cattag">Logic Execution</span> </li>
+<li>Fixed an issue where setting a site property value that did not fit its storage limit resulted in an "Unexpected error" page showing "500 Internal Server Error". This affected secret site properties in particular, whose value is stored encrypted and therefore reaches the limit well before 2000 characters. Service Center now shows a validation message next to the value, explaining that it is too large, and the previously stored value is kept. (RPM-5213) <span class="cattag">Application Runtime</span>  <span class="cattag">Data Access and Manipulation</span> </li>
+<li>Fixed an issue that caused process activities to remain stuck in a running state after a server restart or crash. Now, the Scheduler Service releases these activities when it stops and starts. (RPM-5857) <span class="cattag">Application Runtime</span>  <span class="cattag">Processes</span> </li>
+<li>The "Cannot decrypt the content" error for Secret Site Properties now names the Site Property and states why its value could not be decrypted. (RPM-5974) <span class="cattag">Application Runtime</span>  <span class="cattag">Logic Execution</span> </li>
+<li>Fixed an issue that made Service Center logs, such as Errors and Integrations in Monitoring, slow to load or fail with a timeout on Oracle databases. This occurred when the Error Messages Language setting of the Log database was set in the Configuration Tool to a language such as PORTUGUESE, SPANISH, FRENCH or GERMAN. Now, these logs load as expected. With the default Linguistic Sorting setting, text searches in these logs now ignore case and accents, like in the rest of the platform. (RPM-7397) <span class="cattag">Application Lifecycle</span>  <span class="cattag">Service Center</span> </li>
+<li>Fixed an issue that caused LifeTime to fail to connect to some environments with a 400 Bad Request error when calling internal endpoints. This occurred in environments on Platform Server 11.45.1 or 11.45.2. (RPM-7525) <span class="cattag">Application Lifecycle</span>  <span class="cattag">Server.Identity</span> </li>
+</ul>
+
