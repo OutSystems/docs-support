@@ -2,7 +2,7 @@
 summary: OS-PLUG-FILE-0013 means the OutSystems File Plugin native filesystem operation failed on iOS or Android, often due to storage or OS restrictions.
 tags:
   - Android
-  - Cordova
+  - File Storage
   - iOS
   - Mobile app
   - Native App
