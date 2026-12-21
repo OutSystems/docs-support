@@ -10,7 +10,6 @@ tags:
   - Debugging
   - Logging
   - Mobile app
-  - Performance
   - Troubleshooting
 audience:
   - Developer

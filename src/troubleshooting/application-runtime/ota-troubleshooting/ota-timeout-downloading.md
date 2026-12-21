@@ -9,8 +9,6 @@ tags:
   - Caching
   - End-users
   - Mobile app
-  - Native App
-  - Optimization
   - Performance
   - Troubleshooting
 audience:

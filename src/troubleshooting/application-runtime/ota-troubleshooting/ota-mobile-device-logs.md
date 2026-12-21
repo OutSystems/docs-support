@@ -8,9 +8,11 @@ figma:
 tags:
   - Android
   - Caching
+  - Cordova
   - Debugging
   - Logging
   - Mobile app
+  - Plugins
   - Troubleshooting
 audience:
   - Developer
