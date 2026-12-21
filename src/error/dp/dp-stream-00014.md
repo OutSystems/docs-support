@@ -1,5 +1,5 @@
 ---
-summary: OS-DP-STREAM-00014 error in OutSystems platform log streaming occurs when the destination server returns a gRPC 14 (Unavailable) response.
+summary: OutSystems platform gRPC 14 errors prevent ODC observability data and O11 logs from streaming to the destination server.
 tags:
   - Infrastructure
   - Logging
