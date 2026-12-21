@@ -5,6 +5,7 @@ tags:
   - Optimization
   - Performance
   - SQL
+  - Table
   - Troubleshooting
 summary: OutSystems 11 (O11) users may experience slower database queries after deleting or updating rows due to outdated statistics and data fragmentation.
 locale: en-us
