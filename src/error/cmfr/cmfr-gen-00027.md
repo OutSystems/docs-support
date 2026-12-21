@@ -1,5 +1,5 @@
 ---
-summary: Set a destination to send the email.
+summary: OutSystems 11 (O11) Case Management framework email errors, including missing To, Cc, Bcc, or group destinations in Email_Send.
 tags:
   - Case Management framework
   - Debugging

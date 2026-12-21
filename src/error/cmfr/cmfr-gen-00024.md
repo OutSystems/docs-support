@@ -1,5 +1,5 @@
 ---
-summary: We found more than one record for this transition.
+summary: OutSystems 11 (O11) Case Management duplicate transition errors occur when records share a status pair, so deactivate the extra record.
 tags:
   - Case Management framework
   - Data Integrity

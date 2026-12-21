@@ -1,5 +1,5 @@
 ---
-summary: The expected rule output type does not match this rule type.
+summary: OutSystems 11 (O11) Case Management framework rule output types, including RuleTypeId and Rule_CreateOrUpdate fixes.
 tags:
   - Case Management framework
   - Troubleshooting

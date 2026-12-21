@@ -1,5 +1,5 @@
 ---
-summary: Activity with Id "<activity-identifier-value>" does not belong to Case with Id "<case-identifier-value>".
+summary: Case Management framework in OutSystems 11 (O11) flags mismatched activity and case IDs during activity discard operations.
 tags:
   - Case Management framework
   - Data Integrity

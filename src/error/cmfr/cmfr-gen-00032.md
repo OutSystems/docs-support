@@ -1,5 +1,5 @@
 ---
-summary: Unknown activity action. It must match one from ActivityAction.
+summary: A Case Management framework error in OutSystems 11 (O11) occurs when ActivityActionId doesn't match an ActivityAction static entity.
 tags:
   - Case Management framework
   - Debugging
