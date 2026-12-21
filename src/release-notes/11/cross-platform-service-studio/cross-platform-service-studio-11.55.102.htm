@@ -1,0 +1,29 @@
+---
+isautopublish: true
+pageprivacy: semi-private
+---
+
+<h2 id="cross-platform_service_studio_11.55.102" >Cross-platform Service Studio 11.55.102</h2>
+<div class="info"><p>This is a preliminary version of the document.</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_cross-platform_service_studio_11.55.102" >New in Cross-platform Service Studio 11.55.102</h3>
+<ul>
+<li>It is now possible for AI agents connected to the Service Studio MCP Server to clone an open module.
+The clone opens in a new tab in the background. (R11DT-4143)</li>
+<li>AI agents connected to the Service Studio MCP server can now find public elements in other modules and add them as dependencies to the open module.</p>
+
+<p>Adding a dependency requires the <b>Allow automatically merge and publish</b> option in the MCP Server Settings. (R11DT-4198)</li>
+<li>The refreshReferences tool of the Service Studio MCP server (previously omlRefreshReferences) now accepts an optional list of producers, so AI agents can refresh the references to only those modules.
+It also refuses to run while an edit session is open or holds unmerged changes, so an agent's pending edits are no longer lost. (R11DT-4551)</li>
+<li>Fixed an issue that caused the application to report images that loaded or were replaced by a fallback as failed. (RDEV-10527)</li>
+</ul>
+<h3 id="bug_fixing_cross-platform_service_studio_11.55.102" >Bug Fixing</h3>
+<ul>
+<li>Fixed an issue that prevented AI agents from calling some tools on Service Studio's MCP Server.
+This occurred because the session token was missing from the tools schema.
+Now, they declare it like the other tools. (R11DT-4388)</li>
+<li>Fixed an issue that caused the outline of a popup to stay in its old position when the content was scrolled while the popup was visible. (RDPIM-4127)</li>
+</ul>
+
