@@ -3,6 +3,7 @@ summary: There was an issue generating the app. At least one Cordova plugin uses
 tags:
   - Android
   - Cordova
+  - Debugging
   - Libraries
   - Mobile app
   - Plugins

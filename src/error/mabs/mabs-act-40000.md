@@ -1,6 +1,7 @@
 ---
 summary: Something went wrong while executing your Capacitor Build Actions. Check your build action JSON configurations.
 tags:
+  - Android
   - Capacitor
   - Debugging
   - Mobile app
