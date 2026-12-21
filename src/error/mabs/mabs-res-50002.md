@@ -1,5 +1,5 @@
 ---
-summary: Couldn’t fetch your app resources.
+summary: MABS resource fetch errors stop app package generation; check build logs and retry app package generation on the OutSystems platform.
 tags:
   - Mobile app
   - Troubleshooting
