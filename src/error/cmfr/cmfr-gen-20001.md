@@ -1,5 +1,5 @@
 ---
-summary: It looks like you don't have access. Make sure you're logged in with a registered user.
+summary: Case Management framework login error in OutSystems 11 (O11) requires an active user session before Get service actions run.
 tags:
   - Authentication
   - Authorization

@@ -1,5 +1,5 @@
 ---
-summary: It looks like you don't have access to the activity.
+summary: Case Management framework activity access errors in OutSystems 11 (O11) require checking user assignments, groups, and delegation.
 tags:
   - Authorization
   - Case Management framework
