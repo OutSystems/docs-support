@@ -13,6 +13,7 @@ tags:
   - Troubleshooting
 audience:
   - Developer
+  - Platform administrator
 outsystems-tools:
   - service studio
   - service center
