@@ -1,5 +1,5 @@
 ---
-summary: It looks like your MABS version is outdated, please update it.
+summary: MABS AppShield plugin errors require MABS v6.3 or higher; update your build service version to generate the mobile app package.
 tags:
   - Blocks
   - Mobile app
