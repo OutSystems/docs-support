@@ -20,6 +20,7 @@ outsystems-tools:
   - service center
   - platform server
 coverage-type:
+  - apply
   - unblock
 ---
 
