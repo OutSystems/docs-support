@@ -19,7 +19,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - fix-salesforce-token-error
+  - fix-salesforce-token-error-o11
 ---
 
 # OS-INBL-API-00050
