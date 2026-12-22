@@ -18,7 +18,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
-  - maven-fetch-error
+  - maven-dependency-config
 ---
 
 # OS-MABS-GEN-10001
