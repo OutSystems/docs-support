@@ -94,8 +94,10 @@ The following table lists the plugins that MABS 13 supports and their minimum su
 | --- | --- | --- |
 | [Calendar](https://www.outsystems.com/forge/component-versions/1566) | 4.0.0 or later | 2.0.1 or later |
 | [Contacts](https://www.outsystems.com/forge/component-versions/1394) | 5.0.0 or later | 2.0.2 or later |
+| [InAppBrowser](https://www.outsystems.com/forge/component-versions/1558) | 5.0.0 or later | 4.0.0 or later |
 | [Keyboard](https://www.outsystems.com/forge/component-overview/22852/keyboard-plugin-odc) | - | 1.2.2 or later |
 | [Local Notifications](https://www.outsystems.com/forge/component-overview/1541/local-notifications-plugin) | 8.0.0 or later | 2.0.0 or later |
+| [Location](https://www.outsystems.com/forge/component-overview/1395/location-plugin) | 7.0.0 or later | 3.0.0 or later |
 
 ## Breaking changes { #breaking-changes }
 
