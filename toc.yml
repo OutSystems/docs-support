@@ -307,6 +307,7 @@
     # Vulnerabilities
     - href: security/vulnerabilities/intro.md
     - topics:
+        - href: security/vulnerabilities/vulnerability-RPM-7490.md
         - href: security/vulnerabilities/vulnerability-RPM-7390.md
         - href: security/vulnerabilities/vulnerability-RPM-7375.md
         - href: security/vulnerabilities/vulnerability-RPM-7355.md
