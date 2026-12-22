@@ -2,7 +2,7 @@
 summary: OS-PLUG-FILE-0012 occurs in OutSystems File plugin when DeleteDirectory is called with Recursive=False on a non-empty directory.
 tags:
   - Android
-  - Cordova
+  - File Storage
   - iOS
   - Mobile app
   - Plugins

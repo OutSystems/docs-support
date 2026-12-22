@@ -3,6 +3,7 @@ summary: "OS-MABS-GEN-40013 in OutSystems platform mobile builds: replace requir
 tags:
   - Cordova
   - Debugging
+  - JavaScript
   - Mobile app
   - Plugins
   - Troubleshooting
