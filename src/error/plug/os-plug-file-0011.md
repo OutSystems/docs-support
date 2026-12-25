@@ -2,7 +2,7 @@
 summary: OS-PLUG-FILE-0011 in the OutSystems File plugin means a parent directory is missing; pass Recursive=True to CreateDirectory to fix it.
 tags:
   - Android
-  - Cordova
+  - File Storage
   - iOS
   - Mobile app
   - Plugins

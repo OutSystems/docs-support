@@ -7,6 +7,8 @@ platform-version: o11
 figma:
 tags:
   - Best Practices
+  - Data
+  - Forge
   - Security
 audience:
   - Developer
