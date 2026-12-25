@@ -22,7 +22,6 @@ coverage-type:
   - unblock
 topic:
   - queue-integration-work
-  - timer-overview
 ---
 
 # Dealing with slow integrations triggered by a screen action or by a process
