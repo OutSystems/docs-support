@@ -1,5 +1,5 @@
 ---
-summary: Cordova / Capacitor isn't defined
+summary: File Viewer plugin errors in the OutSystems platform occur when Cordova or Capacitor bridges are unavailable in native mobile apps.
 tags:
   - Capacitor
   - Cordova
