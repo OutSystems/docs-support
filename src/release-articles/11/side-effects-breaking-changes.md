@@ -36,6 +36,36 @@ As such, before introducing a breaking change for a new release, OutSystems care
 
 ## Breaking changes
 
+### Introduced in Platform Server 11.46.0
+
+1\. <a id="bc-11460-1"></a>
+
+**Issue**: Service Studio shows an error when you test a REST API method, or import or refresh a REST API from a Swagger URL, in the following cases:
+
+* You use a Service Studio version earlier than 11.55.96. The request fails with HTTP error 400.
+* The module isn't published, or you don't have permission to publish the module. The request fails with HTTP error 403.
+* The URL doesn't use HTTP or HTTPS. The request fails with an unsupported protocol error.
+
+**Runtime**: Traditional web, Reactive web, Mobile
+
+**Rationale**: Before Platform Server runs these requests, now it checks that you have permission to publish the module and that the URL uses HTTP or HTTPS. These checks improve the security of consuming REST APIs.
+
+**Fix**: Upgrade Service Studio to version 11.55.96 or later. Make sure you have permission to publish the module, and publish it at least once. Use URLs that start with `http://` or `https://`.
+
+2\. <a id="bc-11460-2"></a>
+
+**Issue**: Service Studio shows an error when you consume a SOAP web service from a URL, refresh it, or check it for updates, in the following cases:
+
+* You use a Service Studio version earlier than 11.55.100. The request fails with HTTP error 400.
+* The module isn't published, or you don't have permission to publish the module. The request fails with HTTP error 403.
+* The WSDL, or a WSDL or schema that it imports, has an address that doesn't use HTTP or HTTPS. Examples are file paths, network shares, and `FTP`, `net.tcp`, or `net.pipe` addresses. The request fails with error 2000.
+
+**Runtime**: Traditional web, Reactive web, Mobile
+
+**Rationale**: Before Platform Server fetches a WSDL, now it checks that you have permission to publish the module and that every WSDL and schema address uses HTTP or HTTPS. These checks improve the security of consuming SOAP web services.
+
+**Fix**: Upgrade Service Studio to version 11.55.100 or later. Make sure you have permission to publish the module, and publish it at least once. Host the WSDL and the files that it imports at addresses that start with `http://` or `https://`.
+
 ### Introduced in Platform Server 11.45.1
 
 1\. <a id="bc-11451-1"></a>
@@ -725,7 +755,7 @@ To check which Modules are affected, run the following query against your Oracle
 
 **Workaround**: Change the 'Name in JSON' of the attributes causing the error so that there are no duplicate values.
 
-#### SOAP Web Services
+#### SOAP web services
 
 11\. <a id="bc-11"></a>
 
