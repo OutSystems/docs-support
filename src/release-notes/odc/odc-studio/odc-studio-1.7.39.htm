@@ -1,0 +1,30 @@
+---
+isautopublish: true
+pageprivacy: semi-private
+---
+
+<h2 id="odc_studio_1.7.39" >ODC Studio 1.7.39</h2>
+<div class="info"><p>This is a preliminary version of the document.</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_odc_studio_1.7.39" >New in ODC Studio 1.7.39</h3>
+<ul>
+<li>Improved the performance of Merge in ODC Studio when merging complex apps or libraries. (RDEV-10770)</li>
+<li>When working on a hotfix, dependencies that the stage runs at a different revision, or doesn't run at all, now have their own icon in the tree. (RDEV-10851)</li>
+<li>Now, ODC Studio creates the sharing rules a cloned app needs only when the clone is first published, so a clone that is never published leaves none behind. Rules are created only for the dependencies the original app used, and they are removed if the publish upload is refused. (RDEV-10904)</li>
+<li>Improved the messages shown when publishing a hotfix. They now name the app, the revision and the stage, and when publishing fails they say whether to fix the listed errors or try again. (RDEV-10953)</li>
+</ul>
+<h3 id="bug_fixing_odc_studio_1.7.39" >Bug Fixing</h3>
+<ul>
+<li>Fixed an issue that caused the status bar to wrap into two lines when the user name or server name was long. (RDEV-10083)</li>
+<li>Fixed an issue that caused the app's properties to be listed under the Upgrade Messages header, and the app's name to appear in two Name rows, in Compare and Merge dialog. (RDEV-10930)</li>
+<li>Fixed an issue that closed ODC Studio without opening the hotfix when developers clicked Open in the Open Hotfix Mode dialog. This occurred when starting a hotfix for an app on a computer where ODC Studio had not previously logged in to the organization, and when any dialog appeared before the first ODC Studio window opened. (RDEV-10955)</li>
+<li>Fixed an issue in ODC Studio where the action calling settings help popover in the AI agent editor was cut off after its first lines and repeated the section label as its title. Now the popover is shown in full and is titled Stop conditions. (RDPIM-4382)</li>
+<li>Fixed an issue that caused Mentor to merge the changes it made to an app before a response failed, for example when the AI service fails in the middle of the response. (RDPIM-4505)</li>
+<li>Fixed an issue that caused the IDE to crash when the UI editor toolbar was refreshed and the alignment of a widget could not be evaluated. This occurred intermittently while the IDE checked for dependency updates after an element was opened. (RDPIM-4513)</li>
+<li>Fixed an issue that caused the ODC Studio window to hang when the data preview of an aggregate or SQL query failed. (RDPIM-4526)</li>
+<li>Fixed an issue that caused the Test tab of REST methods to send form-encoded bodies differently from the published app.  (RPM-7320)</li>
+<li>Fixed an issue that showed a "has broken dependencies" message when adding a public element from another app, and removed that element from apps that already used it. This occurred when the element used a library element that the library's latest version no longer has, such as OutSystems UI DropdownItem, while the apps used an older version of that library. (RPM-7519)</li>
+</ul>
+
