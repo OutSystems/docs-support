@@ -1,0 +1,22 @@
+---
+isautopublish: true
+pageprivacy: public
+---
+
+<h2 id="lifetime_management_console_11.37.0" >LifeTime Management Console 11.37.0</h2>
+<div class="info"><p>Released on Dec 30, 2026</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="new_in_lifetime_management_console_11.37.0" >New in LifeTime Management Console 11.37.0</h3>
+<ul>
+<li>Fixed an issue where the Service Accounts list in LifeTime (User Management > Service Accounts) showed "No service accounts to show" for environments running on Oracle, even though the service accounts existed and worked normally. (R11CT-5471)</li>
+<li>You can now revoke service account tokens that are still in their grace period, without waiting for the grace period to end. The newest token stays active. (R11CT-5492)</li>
+<li>You can now use LifeTime API v3, built on standard REST with consistent response and error formats and paginated results. This first release is in Beta and covers four domains: Identity Providers (automate provisioning end to end), Applications (manage the full application lifecycle), Environments (read environment configuration details) and Modules (retrieve module details and source-code packages for your CI pipeline). Additional domains will roll out incrementally.
+<a href="https://www.outsystems.com/tk/redirect?g=5d337066-09ef-4fa3-9c56-5a7b92a48619">Check the LifeTime API v3 swagger here.</a> (R11CT-5510)</li>
+</ul>
+<h3 id="bug_fixing_lifetime_management_console_11.37.0" >Bug Fixing</h3>
+<ul>
+<li>Fixed bug on LifeTime that would return empty values for users, teams and roles in the APIs. (RDUCO-1180)</li>
+</ul>
+
