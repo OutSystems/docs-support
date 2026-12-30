@@ -1,0 +1,15 @@
+---
+isautopublish: true
+pageprivacy: public
+---
+
+<h2 id="outsystems_developer_cloud_2026-12-30" >OutSystems Developer Cloud 2026-12-30</h2>
+<div class="info"><p>Released on Dec 30, 2026</p></div>
+
+
+<style>.cattag {background: #f4f2ff; color: #6a6581; padding: 4px 10px;}</style>
+<h3 id="bug_fixing_outsystems_developer_cloud_2026-12-30" >Bug Fixing</h3>
+<ul>
+<li>Fixed slow queries on SQL Server that join two text columns with different maximum lengths. The query sent to SQL Server used to convert one of the columns, which stopped SQL Server from using the column's index. That conversion is no longer sent, so these joins run fast again and return the same results. Other databases are not affected. (RDDFT-2395)</li>
+</ul>
+
