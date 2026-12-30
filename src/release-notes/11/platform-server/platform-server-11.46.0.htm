@@ -36,5 +36,7 @@ uninstall it if no other software on the server requires it. (R11DT-4401)</li>
 <li>Fixed a security issue that allowed low-privileged IT users to bypass publish permissions in the SOAP features of Service Studio. Requires Service Studio 11.55.100 or later. Check OutSystems 11 side effects and breaking changes for more details. (RPM-7376) <span class="cattag">Application Runtime</span> </li>
 <li>Fixed a security issue that allowed an authenticated user to override App Feedback theme resources. (RPM-7424) <span class="cattag">Application Lifecycle</span>  <span class="cattag">App Feedback Backoffice / ECT</span> </li>
 <li>Fixed an issue where an unauthenticated user could view the name and email of the infrastructure administrator. (RPM-7460) <span class="cattag">Application Lifecycle</span>  <span class="cattag">Service Center</span> </li>
+<li>Fixed a security issue in App Feedback where feedback submitted through the legacy endpoint was not properly sanitized. (RPM-7510) <span class="cattag">Application Lifecycle</span>  <span class="cattag">Service Center</span> </li>
+<li>Fixed a security issue in App Feedback where feedback submitted through the legacy feedback endpoint could make the server request addresses chosen by the sender. (RPM-7511) <span class="cattag">Application Lifecycle</span>  <span class="cattag">App Feedback Backoffice / ECT</span> </li>
 </ul>
 
