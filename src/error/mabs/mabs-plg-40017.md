@@ -19,6 +19,7 @@ coverage-type:
   - unblock
 topic:
   - plugin-dependency-error
+isautopublish: true
 ---
 
 # OS-MABS-PLG-40017
@@ -44,10 +45,16 @@ Check the build logs on Service Center and fix the plugin dependency to match
 the Cordova version or change the MABS version to a version compatible with the
 plugin. Then, try to generate your application again.
 
-You can check the [release
-notes](https://success.outsystems.com/Support/Release_Notes/Mobile_Apps_Build_Service_Versions)
-page of the MABS version you are using to validate the versions for Cordova CLI
+You can check the [MABS
+versions](../../release-articles/mabs/mabs-versions.md) article for the MABS
+version you are using to validate the versions for Cordova CLI
 or Cordova engine (android/ios).
+
+<div class="info" markdown="1">
+
+In MABS 13, a plugin whose `plugin.xml` declares a `cordova-ios` engine lower than 8 isn't added to the iOS app. The build doesn't show an error, so this error doesn't appear for it. The symptom is a missing plugin at runtime. To check, open the plugin's `plugin.xml` and look for `<engine name="cordova-ios" .../>`. For more information, refer to [Breaking changes for Cordova iOS apps](../../release-articles/mabs/mabs-13.md#breaking-changes-cordova-ios).
+
+</div>
 
 Learn more about generating mobile apps and how to get the build logs
 [here](https://success.outsystems.com/Documentation/11/Delivering_Mobile_Apps/Generate_and_Distribute_Your_Mobile_App#download-mobile-app-build-logs).

@@ -1,8 +1,8 @@
 ---
-summary: Explore troubleshooting techniques for mobile app generation issues in OutSystems 11 (O11) with a focus on MABS compatibility and plugin updates.
+summary: OutSystems 11 (O11) mobile app generation troubleshooting covers MABS plugin compatibility, SDK mismatches, build logs, and Cordova errors.
 tags:
   - Android
-  - Forge
+  - Cordova
   - iOS
   - Mobile app
   - Native App
@@ -15,6 +15,7 @@ platform-version: o11
 figma: https://www.figma.com/file/6tXLupLiqfG9FOElATTGQU/Troubleshooting?node-id=605:958
 audience:
   - Developer
+  - Tech lead
 outsystems-tools:
   - service studio
   - forge
@@ -33,9 +34,8 @@ This article contains information that's intended to help in the troubleshooting
 
 **Note**:
 
-* In this article, the [the MABS versions article](https://success.outsystems.com/Support/Release_Notes/Mobile_Apps_Build_Service_Versions) is used to troubleshoot some of the issues. If you need to know more about MABS, you can [read this article](https://success.outsystems.com/Documentation/11/Delivering_Mobile_Apps/Mobile_Apps_Build_Service).
-
-* If you have upgraded to MABS 5.0, check also some upgrade-specific issues in [this article](troubleshoot-issues-with-mabs-5.md).
+* To check the changes in each MABS version, refer to [MABS versions](https://success.outsystems.com/Support/Release_Notes/Mobile_Apps_Build_Service_Versions). To learn how MABS builds your mobile apps, refer to [Mobile Apps Build Service](https://success.outsystems.com/Documentation/11/Delivering_Mobile_Apps/Mobile_Apps_Build_Service).
+* If you upgraded to MABS 5.0, refer to [Troubleshoot issues with MABS 5](troubleshoot-issues-with-mabs-5.md) for issues specific to the upgrade.
 
 ## Common issues
 
@@ -60,6 +60,8 @@ The error message contains this information:
 * Plugin name. The name of the plugin in Forge.
 * Version. The version information refers to the Forge version.
 
+For the minimum plugin versions that MABS 13 requires, refer to [System requirements](../../release-articles/mabs/mabs-13.md#system-requirements) in the MABS 13 release notes.
+
 #### MABS 7 and below
 
 ```
@@ -77,7 +79,7 @@ The error message contains this information:
 * Plugin name. The name of the plugin as identified in the git repository. The name in Forge is similar to it.
 * Version. The version information refers to the OutSystems git repository and tags that OutSystems uses to build the plugin. Note that this is **not** the Forge version of the plugin.
 
-### Error Installing via QR Code in iOS 13
+### Error installing via QR code in iOS 13
 
 When scanning a QR Code to install an application on Safari, it generates an error if the operating system is iOS 13.
 
@@ -89,7 +91,7 @@ If a Platform Server update isn't an option, one workaround is to turn off the D
 
 1. Go to **Advanced > Experimental Features**
 
-    ![Screenshot of iOS Safari Experimental Features settings highlighting the 'Disable Web SQL' option.](images/error-installing-via-qr-code-in-ios-13.png "iOS Safari Experimental Features Settings")
+    ![Screenshot of iOS Safari Experimental Features settings highlighting the 'Disable Web SQL' option.](images/error-installing-via-qr-code-in-ios-13-is.png "iOS Safari Experimental Features Settings")
 
 1. At the end turn off the option that says **Disable Web SQL**
 
@@ -99,7 +101,7 @@ When using the new iPadOS, it won’t be possible to install an IPA file from th
 
 To overtake this issue you can **Request Mobile Website** (see the image below) to get the same behavior as with iPadOS.
 
-![Screenshot showing the 'Request Mobile Website' option in Safari's dropdown menu on iPadOS.](images/cannot-install-ipas-on-ipados-with-ios-13.png "Request Mobile Website Option in Safari on iPadOS")
+![Screenshot showing the 'Request Mobile Website' option in Safari's dropdown menu on iPadOS.](images/cannot-install-ipas-on-ipados-with-ios-13-is.png "Request Mobile Website Option in Safari on iPadOS")
 
 ### UIWebView warning when submitting to Apple Store
 
@@ -135,7 +137,7 @@ Each MABS version used to generate a mobile app targets a given native SDK versi
 
 In the following example (in the Extensibility Configurations of the module), we're using some Cordova preferences to change the native SDK in an app to target Android SDK 22.
 
-![Code snippet of Extensibility Configurations specifying 'android-targetSdkVersion' as '22'.](images/troubleshoot-mobile-apps-generation-1.png "Extensibility Configurations for Android SDK Version")
+![Code snippet of Extensibility Configurations specifying 'android-targetSdkVersion' as '22'.](images/troubleshoot-mobile-apps-generation-1-ss.png "Extensibility Configurations for Android SDK Version")
 
 In this case we were using MABS 5.0 and its specifications in [MABS versions](../../release-articles/mabs/mabs-versions.md) tells us that the version 28 of the Android SDK is required. So, we must change the `value` to version 28 to be able to submit the app to the Play Store.
 
@@ -147,7 +149,7 @@ It’s recommended that we use a tagged version of a plugin. If not, we’ll be 
 
 For instance, with GitHub repositories we should use `<GitHubLink>#<TagVersion>` as the following example shows in the Extensibility Configurations of the module:
 
-![Code snippet of Extensibility Configurations with a plugin URL pointing to a GitHub repository.](images/troubleshoot-mobile-apps-generation-2.png "Extensibility Configurations for Plugin with GitHub URL")
+![Code snippet of Extensibility Configurations with a plugin URL pointing to a GitHub repository.](images/troubleshoot-mobile-apps-generation-2-ss.png "Extensibility Configurations for Plugin with GitHub URL")
 
 ### Not using tagged versions of plugin dependencies
 
@@ -155,7 +157,7 @@ If the plugin dependencies aren't targeting a specific version of a library, the
 
 For example, a Google Analytics plugin is using `play-services-analytics`, but allows any version to be used, as it can be seen in the following section of its `plugin.xml` file:
 
-![Code snippet from a plugin.xml file showing a dependency on 'com.google.android.gms:play-services-analytics:+' version.](images/troubleshoot-mobile-apps-generation-3.png "Plugin XML Dependency Configuration")
+![Code snippet from a plugin.xml file showing a dependency on 'com.google.android.gms:play-services-analytics:+' version.](images/troubleshoot-mobile-apps-generation-3-ss.png "Plugin XML Dependency Configuration")
 
 The “+” sign allows the latest version available to be used when generating the app, but if major changes are done to `play-services-analytics`, it might become incompatible with [the MABS  requirements](../../release-articles/mabs/mabs-versions.md) or other plugins.
 
@@ -294,7 +296,7 @@ While generating the mobile app, the “Error fetching Cordova plugin” error i
 
 By checking the logs there’s a more detailed message:
 
-![Log file excerpt displaying an error message indicating failure to fetch a Cordova plugin due to a missing '1.5.0' tag in the Git repository.](images/troubleshoot-mobile-apps-generation-4.png "Log File Error for Fetching Cordova Plugin")
+![Log file excerpt displaying an error message indicating failure to fetch a Cordova plugin due to a missing '1.5.0' tag in the Git repository.](images/troubleshoot-mobile-apps-generation-4-ss.png "Log File Error for Fetching Cordova Plugin")
 
 It shows that the 1.5.0 tag defined in the plugin doesn't exist in GitHub.
 
@@ -306,7 +308,7 @@ Like before, the “Error fetching Cordova plugin” error is raised.
 
 By checking the logs we can see a more detailed message:
 
-![Log file excerpt showing an error message about a missing configuration zip file for the Pushwoosh plugin.](images/troubleshoot-mobile-apps-generation-5.png "Log File Error for Missing Configuration Zip File")
+![Log file excerpt showing an error message about a missing configuration zip file for the Pushwoosh plugin.](images/troubleshoot-mobile-apps-generation-5-ss.png "Log File Error for Missing Configuration Zip File")
 
 In this case the log shows that a configuration archive is missing for the Pushwoosh plugin. The instructions for the plugin state that a “google-services” archive must be included, which ties in with the name of the Cordova hook that failed.
 
@@ -320,7 +322,13 @@ When using plugins, make sure that their implementation complies with [the MABS 
 
 For example, if the `plugin.xml` file contains engine entries like in the image below, make sure they're compatible with Cordova CLI or Android/iOS Engines:
 
-![Code snippet from a plugin.xml file showing Cordova engine version requirements.](images/troubleshoot-mobile-apps-generation-6.png "Plugin XML Cordova Engine Configuration")
+![Code snippet from a plugin.xml file showing Cordova engine version requirements.](images/troubleshoot-mobile-apps-generation-6-ss.png "Plugin XML Cordova Engine Configuration")
+
+<div class="info" markdown="1">
+
+In MABS 13, a plugin whose `plugin.xml` declares a `cordova-ios` engine lower than 8 isn't added to the iOS app. The build doesn't show an error. Make sure the `cordova-ios` engine is 8 or higher. For more information, refer to [Breaking changes for Cordova iOS apps](../../release-articles/mabs/mabs-13.md#breaking-changes-cordova-ios).
+
+</div>
 
 #### Find the plugins causing issues
 
