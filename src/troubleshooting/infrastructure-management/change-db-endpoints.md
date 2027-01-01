@@ -18,6 +18,7 @@ outsystems-tools:
 topic:
   - change-database-address
 coverage-type:
+  - apply
   - unblock
 ---
 
