@@ -1,8 +1,6 @@
 ---
 summary: Something went wrong and we couldn't start the store upload. Try again, and if the problem persists, contact OutSystems Support.
 tags:
-  - Android
-  - iOS
   - Mobile app
   - Native App
   - Troubleshooting

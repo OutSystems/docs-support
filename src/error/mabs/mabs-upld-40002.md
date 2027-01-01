@@ -29,7 +29,7 @@ isautopublish: true
 
 ODC uses a Google Cloud service account JSON to authenticate with the Google Play Developer API associated with your Google Play Console instance to upload your app bundle build to the internal release track.
 
-The file uploaded as the `Service Account JSON` for the store operation is not a valid Google Cloud service account JSON either because the file is not a valid JSON or is missing required fields.
+The file uploaded as the **Service Account JSON** for the store operation is not a valid Google Cloud service account JSON either because the file is not valid JSON or is missing required fields.
 
 ## Impact
 
@@ -37,9 +37,9 @@ ODC can't upload your app bundle build to the Google Play Console.
 
 ## Recommended action
 
-* Confirm if the `type`, `private_key`, and `client_email` keys have been removed from the Google Cloud service account JSON file.
-* If they have been removed, set up a new Google Cloud service account JSON key in your Google Cloud Platform Project and in the Google Play Console.
-* Upload the new JSON key as the `Service Account JSON` in ODC and attempt another store upload.
+* Confirm whether the `type`, `private_key`, and `client_email` keys have been removed from the Google Cloud service account JSON file.
+* If they have been removed, set up a new Google Cloud service account JSON key in your Google Cloud project and in the Google Play Console.
+* Upload the new JSON key as the **Service Account JSON** in ODC and attempt another store upload.
 
 For more information, refer to Google's official documentation on using a [Google Cloud service account JSON with Google Play Console](https://developers.google.com/android-publisher/getting_started#service-account).
 
