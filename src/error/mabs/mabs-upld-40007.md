@@ -1,6 +1,7 @@
 ---
 summary: There's no app in App Store Connect with the bundle identifier <bundle_id>, or the API key can't access it. Create the app record and give the key at least the App Manager role.
 tags:
+  - Authorization
   - iOS
   - Mobile app
   - Native App

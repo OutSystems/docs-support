@@ -5,6 +5,7 @@ tags:
   - iOS
   - Mobile app
   - Native App
+  - Roles
   - Troubleshooting
 guid: ec6ab668-fb60-4951-8822-dbdfe1028bc0
 locale: en-us

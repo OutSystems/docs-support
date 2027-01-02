@@ -2,6 +2,7 @@
 summary: OutSystems Developer Cloud (ODC) MABS app bundle signing errors require the Google Play Console key registered for the package name.
 tags:
   - Android
+  - Deploy
   - Mobile app
   - Troubleshooting
 coverage-type:
