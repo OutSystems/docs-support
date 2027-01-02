@@ -16,6 +16,7 @@ outsystems-tools:
   - service center
   - lifetime
 coverage-type:
+  - apply
   - unblock
 topic:
   - create-a-solution-in-sc
