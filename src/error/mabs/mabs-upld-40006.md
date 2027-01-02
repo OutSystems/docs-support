@@ -19,6 +19,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
+  - fix-api-key-mismatch
 ---
 
 # OS-MABS-UPLD-40006

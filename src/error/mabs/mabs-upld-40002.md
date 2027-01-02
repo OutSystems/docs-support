@@ -8,6 +8,7 @@ tags:
 coverage-type:
   - unblock
 topic:
+  - fix-invalid-service-json
 audience:
   - Developer
   - Platform administrator

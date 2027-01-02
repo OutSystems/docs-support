@@ -19,6 +19,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
+  - retry-credential-upload
 ---
 
 # OS-MABS-UPLD-50001

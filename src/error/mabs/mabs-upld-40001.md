@@ -20,6 +20,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
+  - fix-ios-key-error
 ---
 
 # OS-MABS-UPLD-40001

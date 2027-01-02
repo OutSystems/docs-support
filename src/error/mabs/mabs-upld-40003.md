@@ -18,6 +18,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
+  - fix-build-type-ios
 ---
 
 # OS-MABS-UPLD-40003

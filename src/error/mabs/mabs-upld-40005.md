@@ -18,6 +18,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
+  - fix-ios-api-key
 ---
 
 # OS-MABS-UPLD-40005

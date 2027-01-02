@@ -18,6 +18,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
+  - fix-upload-timeout
 ---
 
 # OS-MABS-UPLD-50007

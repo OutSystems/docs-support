@@ -7,6 +7,7 @@ tags:
 coverage-type:
   - unblock
 topic:
+  - fix-build-type-android
 audience:
   - Developer
 guid: 26e29b8f-fa91-4e7d-8eba-9fe2d79a895d

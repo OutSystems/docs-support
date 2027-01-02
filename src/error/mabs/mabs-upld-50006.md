@@ -17,6 +17,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
+  - fix-upload-start-failure
 ---
 
 # OS-MABS-UPLD-50006

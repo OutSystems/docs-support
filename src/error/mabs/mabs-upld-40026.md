@@ -19,6 +19,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
+  - fix-missing-app-id
 ---
 
 # OS-MABS-UPLD-40026

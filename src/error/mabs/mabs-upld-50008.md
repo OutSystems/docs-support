@@ -19,6 +19,7 @@ outsystems-tools:
 coverage-type:
   - unblock
 topic:
+  - fix-unknown-upload-error
 ---
 
 # OS-MABS-UPLD-50008
